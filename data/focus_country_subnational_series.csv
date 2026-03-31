@@ -1,0 +1,709 @@
+country_iso3,admin_level,admin_name,year,series,value
+CAN,province,Alberta,2013,Predicted,0.443299996361076
+CAN,province,Alberta,2015,Predicted,0.437736412887784
+CAN,province,Alberta,2017,Predicted,0.439207094750565
+CAN,province,Alberta,2019,Predicted,0.439009193152565
+CAN,province,British Columbia,2013,Predicted,0.418395074718479
+CAN,province,British Columbia,2015,Predicted,0.421631161138493
+CAN,province,British Columbia,2017,Predicted,0.406084996178635
+CAN,province,British Columbia,2019,Predicted,0.410108756095325
+CAN,province,Manitoba,2013,Predicted,0.415316494792401
+CAN,province,Manitoba,2015,Predicted,0.421251799800596
+CAN,province,Manitoba,2017,Predicted,0.428262442032108
+CAN,province,Manitoba,2019,Predicted,0.410018185872029
+CAN,province,New Brunswick,2013,Predicted,0.405377423651496
+CAN,province,New Brunswick,2015,Predicted,0.408004272355699
+CAN,province,New Brunswick,2017,Predicted,0.407628030906673
+CAN,province,New Brunswick,2019,Predicted,0.400594263714443
+CAN,province,Newfoundland and Labrador,2013,Predicted,0.406521436434493
+CAN,province,Newfoundland and Labrador,2015,Predicted,0.410171652260623
+CAN,province,Newfoundland and Labrador,2017,Predicted,0.408194736975841
+CAN,province,Newfoundland and Labrador,2019,Predicted,0.408439930011798
+CAN,province,Nova Scotia,2013,Predicted,0.408476075643929
+CAN,province,Nova Scotia,2015,Predicted,0.414487890183614
+CAN,province,Nova Scotia,2017,Predicted,0.403584132275448
+CAN,province,Nova Scotia,2019,Predicted,0.404156377605699
+CAN,province,Ontario,2013,Predicted,0.471698248035053
+CAN,province,Ontario,2015,Predicted,0.466858406903169
+CAN,province,Ontario,2017,Predicted,0.453272451592499
+CAN,province,Ontario,2019,Predicted,0.459546478843443
+CAN,province,Prince Edward Island,2013,Predicted,0.41806178412763
+CAN,province,Prince Edward Island,2015,Predicted,0.41885904317797
+CAN,province,Prince Edward Island,2017,Predicted,0.436220759958456
+CAN,province,Prince Edward Island,2019,Predicted,0.435839315513061
+CAN,province,Quebec,2013,Predicted,0.447671184086392
+CAN,province,Quebec,2015,Predicted,0.452006785382216
+CAN,province,Quebec,2017,Predicted,0.426758706557573
+CAN,province,Quebec,2019,Predicted,0.445299317919018
+CAN,province,Saskatchewan,2013,Predicted,0.425122849917545
+CAN,province,Saskatchewan,2015,Predicted,0.426523274358714
+CAN,province,Saskatchewan,2017,Predicted,0.417982238880341
+CAN,province,Saskatchewan,2019,Predicted,0.429430117009312
+ECU,province_or_special_code,Azuay,2019,Predicted,0.407007467311767
+ECU,province_or_special_code,Canar,2019,Predicted,0.353741203938996
+ECU,province_or_special_code,Carchi,2019,Predicted,0.300593262884147
+ECU,province_or_special_code,Chimborazo,2019,Predicted,0.365435797991848
+ECU,province_or_special_code,Cotopaxi,2019,Predicted,0.364906781214255
+ECU,province_or_special_code,Galapagos,2019,Predicted,0.449966347561402
+ECU,province_or_special_code,Imbabura,2019,Predicted,0.356604395924039
+ECU,province_or_special_code,Loja,2019,Predicted,0.30564756011474
+ECU,province_or_special_code,Pastaza,2019,Predicted,0.309414381264494
+ECU,province_or_special_code,Pichincha,2019,Predicted,0.389673934401553
+ECU,province_or_special_code,Santo Domingo de los Tsachilas,2019,Predicted,0.317521524607935
+ECU,province_or_special_code,Tungurahua,2019,Predicted,0.414873727979158
+JOR,governorate,Ajlun,2015,Predicted,0.478526907141861
+JOR,governorate,Aqaba,2015,Predicted,0.475377904891747
+JPN,prefecture,三重県,1994,Predicted,0.515351934531921
+JPN,prefecture,三重県,1999,Predicted,0.491442350338293
+JPN,prefecture,三重県,2004,Predicted,0.56481093029577
+JPN,prefecture,三重県,2009,Predicted,0.537232783986884
+JPN,prefecture,三重県,2014,Predicted,0.542373809962061
+JPN,prefecture,京都府,1994,Predicted,0.509048120715446
+JPN,prefecture,京都府,1999,Predicted,0.504890168884151
+JPN,prefecture,京都府,2004,Predicted,0.575948139117871
+JPN,prefecture,京都府,2009,Predicted,0.570689332320645
+JPN,prefecture,京都府,2014,Predicted,0.557386290528964
+JPN,prefecture,兵庫県,1994,Predicted,0.512992720306554
+JPN,prefecture,兵庫県,1999,Predicted,0.507821827991909
+JPN,prefecture,兵庫県,2004,Predicted,0.553145473403623
+JPN,prefecture,兵庫県,2009,Predicted,0.528363205943419
+JPN,prefecture,兵庫県,2014,Predicted,0.524648682380112
+JPN,prefecture,和歌山県,1994,Predicted,0.495495133054105
+JPN,prefecture,和歌山県,1999,Predicted,0.478641232357708
+JPN,prefecture,和歌山県,2004,Predicted,0.565673994285686
+JPN,prefecture,和歌山県,2009,Predicted,0.53204287910372
+JPN,prefecture,和歌山県,2014,Predicted,0.51412928141953
+JPN,prefecture,埼玉県,1994,Predicted,0.467263790206284
+JPN,prefecture,埼玉県,1999,Predicted,0.459547870843467
+JPN,prefecture,埼玉県,2004,Predicted,0.517802082779909
+JPN,prefecture,埼玉県,2009,Predicted,0.531828256157754
+JPN,prefecture,埼玉県,2014,Predicted,0.526515075005568
+JPN,prefecture,大阪府,1994,Predicted,0.487973299384332
+JPN,prefecture,大阪府,1999,Predicted,0.494612033727776
+JPN,prefecture,大阪府,2004,Predicted,0.526536724545183
+JPN,prefecture,大阪府,2009,Predicted,0.487138528816038
+JPN,prefecture,大阪府,2014,Predicted,0.497362288433063
+JPN,prefecture,奈良県,1994,Predicted,0.474083419860342
+JPN,prefecture,奈良県,1999,Predicted,0.47755057122206
+JPN,prefecture,奈良県,2004,Predicted,0.558994811528674
+JPN,prefecture,奈良県,2009,Predicted,0.553764896655744
+JPN,prefecture,奈良県,2014,Predicted,0.546036488994294
+JPN,prefecture,徳島県,1994,Predicted,0.513241526069278
+JPN,prefecture,徳島県,1999,Predicted,0.4842512655856
+JPN,prefecture,徳島県,2004,Predicted,0.581254473373937
+JPN,prefecture,徳島県,2009,Predicted,0.55725471667491
+JPN,prefecture,徳島県,2014,Predicted,0.553328225295644
+JPN,prefecture,愛知県,1994,Predicted,0.485383823459137
+JPN,prefecture,愛知県,1999,Predicted,0.494733480950401
+JPN,prefecture,愛知県,2004,Predicted,0.53053210463171
+JPN,prefecture,愛知県,2009,Predicted,0.500246290914459
+JPN,prefecture,愛知県,2014,Predicted,0.512646253397949
+JPN,prefecture,福岡県,1994,Predicted,0.498909686319342
+JPN,prefecture,福岡県,1999,Predicted,0.49458233655866
+JPN,prefecture,福岡県,2004,Predicted,0.545757182859391
+JPN,prefecture,福岡県,2009,Predicted,0.524061695258835
+JPN,prefecture,福岡県,2014,Predicted,0.508586711987314
+JPN,prefecture,香川県,1994,Predicted,0.509760418832089
+JPN,prefecture,香川県,1999,Predicted,0.495895243141652
+JPN,prefecture,香川県,2004,Predicted,0.554284796819355
+JPN,prefecture,香川県,2009,Predicted,0.52427866340532
+JPN,prefecture,香川県,2014,Predicted,0.524379493682265
+JPN,region,近畿地方,1994,Predicted,0.498012068327537
+JPN,region,近畿地方,1999,Predicted,0.498150855926785
+JPN,region,近畿地方,2004,Predicted,0.549188811908023
+JPN,region,近畿地方,2009,Predicted,0.523608011058007
+JPN,region,近畿地方,2014,Predicted,0.522739589814931
+TWN,county_city,Chiayi City,1994,Predicted,0.317875935686667
+TWN,county_city,Chiayi City,1995,Predicted,0.366454528071991
+TWN,county_city,Chiayi City,1996,Predicted,0.374909665845397
+TWN,county_city,Chiayi City,1997,Predicted,0.354909665845397
+TWN,county_city,Chiayi City,1998,Predicted,0.385306491242223
+TWN,county_city,Chiayi City,1999,Predicted,0.379195380131112
+TWN,county_city,Chiayi City,2000,Predicted,0.399195380131112
+TWN,county_city,Chiayi City,2001,Predicted,0.457359962223627
+TWN,county_city,Chiayi City,2002,Predicted,0.449026628890294
+TWN,county_city,Chiayi City,2003,Predicted,0.471685359049024
+TWN,county_city,Chiayi City,2004,Predicted,0.464185359049024
+TWN,county_city,Chiayi City,2005,Predicted,0.450852025715691
+TWN,county_city,Chiayi City,2006,Predicted,0.498471073334738
+TWN,county_city,Chiayi City,2007,Predicted,0.442359962223627
+TWN,county_city,Chiayi City,2008,Predicted,0.409026628890294
+TWN,county_city,Chiayi City,2009,Predicted,0.347250187302531
+TWN,county_city,Chiayi City,2010,Predicted,0.357250187302531
+TWN,county_city,Chiayi City,2011,Predicted,0.448779870019384
+TWN,county_city,Chiayi City,2012,Predicted,0.357250187302531
+TWN,county_city,Chiayi City,2013,Predicted,0.357250187302531
+TWN,county_city,Chiayi County,1994,Predicted,0.317875935686667
+TWN,county_city,Chiayi County,1995,Predicted,0.366454528071991
+TWN,county_city,Chiayi County,1996,Predicted,0.374909665845397
+TWN,county_city,Chiayi County,1997,Predicted,0.354909665845397
+TWN,county_city,Chiayi County,1998,Predicted,0.385306491242223
+TWN,county_city,Chiayi County,1999,Predicted,0.379195380131112
+TWN,county_city,Chiayi County,2000,Predicted,0.399195380131112
+TWN,county_city,Chiayi County,2001,Predicted,0.457359962223627
+TWN,county_city,Chiayi County,2002,Predicted,0.449026628890294
+TWN,county_city,Chiayi County,2003,Predicted,0.471685359049024
+TWN,county_city,Chiayi County,2004,Predicted,0.464185359049024
+TWN,county_city,Chiayi County,2005,Predicted,0.450852025715691
+TWN,county_city,Chiayi County,2006,Predicted,0.498471073334738
+TWN,county_city,Chiayi County,2007,Predicted,0.442359962223627
+TWN,county_city,Chiayi County,2008,Predicted,0.409026628890294
+TWN,county_city,Chiayi County,2009,Predicted,0.347250187302531
+TWN,county_city,Chiayi County,2010,Predicted,0.357250187302531
+TWN,county_city,Chiayi County,2011,Predicted,0.448779870019384
+TWN,county_city,Chiayi County,2012,Predicted,0.357250187302531
+TWN,county_city,Chiayi County,2013,Predicted,0.357250187302531
+TWN,county_city,Hsinchu City,1994,Predicted,0.448060114430629
+TWN,county_city,Hsinchu City,1995,Predicted,0.545363514768702
+TWN,county_city,Hsinchu City,1996,Predicted,0.507030181435369
+TWN,county_city,Hsinchu City,1997,Predicted,0.459317083722271
+TWN,county_city,Hsinchu City,1998,Predicted,0.438774400144914
+TWN,county_city,Hsinchu City,1999,Predicted,0.452663289033803
+TWN,county_city,Hsinchu City,2000,Predicted,0.435996622367136
+TWN,county_city,Hsinchu City,2001,Predicted,0.424740914604579
+TWN,county_city,Hsinchu City,2002,Predicted,0.440852025715691
+TWN,county_city,Hsinchu City,2003,Predicted,0.500661351500866
+TWN,county_city,Hsinchu City,2004,Predicted,0.494913227811566
+TWN,county_city,Hsinchu City,2005,Predicted,0.537392120731635
+TWN,county_city,Hsinchu City,2006,Predicted,0.497637740001405
+TWN,county_city,Hsinchu City,2007,Predicted,0.429026628890294
+TWN,county_city,Hsinchu City,2008,Predicted,0.419740914604579
+TWN,county_city,Hsinchu City,2009,Predicted,0.398349125247463
+TWN,county_city,Hsinchu City,2010,Predicted,0.448779870019384
+TWN,county_city,Hsinchu City,2011,Predicted,0.475446536686051
+TWN,county_city,Hsinchu City,2012,Predicted,0.448779870019384
+TWN,county_city,Hsinchu City,2013,Predicted,0.360206268104606
+TWN,county_city,Hsinchu County,1994,Predicted,0.448060114430629
+TWN,county_city,Hsinchu County,1995,Predicted,0.545363514768702
+TWN,county_city,Hsinchu County,1996,Predicted,0.507030181435369
+TWN,county_city,Hsinchu County,1997,Predicted,0.459317083722271
+TWN,county_city,Hsinchu County,1998,Predicted,0.438774400144914
+TWN,county_city,Hsinchu County,1999,Predicted,0.452663289033803
+TWN,county_city,Hsinchu County,2000,Predicted,0.435996622367136
+TWN,county_city,Hsinchu County,2001,Predicted,0.424740914604579
+TWN,county_city,Hsinchu County,2002,Predicted,0.440852025715691
+TWN,county_city,Hsinchu County,2003,Predicted,0.500661351500866
+TWN,county_city,Hsinchu County,2004,Predicted,0.494913227811566
+TWN,county_city,Hsinchu County,2005,Predicted,0.537392120731635
+TWN,county_city,Hsinchu County,2006,Predicted,0.497637740001405
+TWN,county_city,Hsinchu County,2007,Predicted,0.429026628890294
+TWN,county_city,Hsinchu County,2008,Predicted,0.419740914604579
+TWN,county_city,Hsinchu County,2009,Predicted,0.398349125247463
+TWN,county_city,Hsinchu County,2010,Predicted,0.448779870019384
+TWN,county_city,Hsinchu County,2011,Predicted,0.475446536686051
+TWN,county_city,Hsinchu County,2012,Predicted,0.448779870019384
+TWN,county_city,Hsinchu County,2013,Predicted,0.360206268104606
+TWN,county_city,Keelung City,1994,Predicted,
+TWN,county_city,Keelung City,1995,Predicted,
+TWN,county_city,Keelung City,1996,Predicted,
+TWN,county_city,Keelung City,1997,Predicted,
+TWN,county_city,Keelung City,1998,Predicted,
+TWN,county_city,Keelung City,1999,Predicted,
+TWN,county_city,Keelung City,2000,Predicted,
+TWN,county_city,Keelung City,2001,Predicted,
+TWN,county_city,Keelung City,2002,Predicted,
+TWN,county_city,Keelung City,2003,Predicted,
+TWN,county_city,Keelung City,2004,Predicted,
+TWN,county_city,Keelung City,2005,Predicted,
+TWN,county_city,Keelung City,2006,Predicted,
+TWN,county_city,Keelung City,2007,Predicted,
+TWN,county_city,Keelung City,2008,Predicted,
+TWN,county_city,Keelung City,2009,Predicted,
+TWN,county_city,Keelung City,2010,Predicted,
+TWN,county_city,Keelung City,2011,Predicted,
+TWN,county_city,Keelung City,2012,Predicted,
+TWN,county_city,Keelung City,2013,Predicted,
+TWN,county_city,Miaoli County,1994,Predicted,0.399066480470527
+TWN,county_city,Miaoli County,1995,Predicted,0.466139602054328
+TWN,county_city,Miaoli County,1996,Predicted,0.426821624865405
+TWN,county_city,Miaoli County,1997,Predicted,0.465097712301336
+TWN,county_city,Miaoli County,1998,Predicted,0.42096817027104
+TWN,county_city,Miaoli County,1999,Predicted,0.444564968226591
+TWN,county_city,Miaoli County,2000,Predicted,0.455979769706037
+TWN,county_city,Miaoli County,2001,Predicted,0.445776342129359
+TWN,county_city,Miaoli County,2002,Predicted,0.454771536110955
+TWN,county_city,Miaoli County,2003,Predicted,0.486130294596048
+TWN,county_city,Miaoli County,2004,Predicted,0.508658450846442
+TWN,county_city,Miaoli County,2005,Predicted,0.51960743072092
+TWN,county_city,Miaoli County,2006,Predicted,0.501046575626413
+TWN,county_city,Miaoli County,2007,Predicted,0.482843520810358
+TWN,county_city,Miaoli County,2008,Predicted,0.459133452994035
+TWN,county_city,Miaoli County,2009,Predicted,0.439329034762369
+TWN,county_city,Miaoli County,2010,Predicted,0.45160622297077
+TWN,county_city,Miaoli County,2011,Predicted,0.515866551848154
+TWN,county_city,Miaoli County,2012,Predicted,0.456193107591701
+TWN,county_city,Miaoli County,2013,Predicted,0.421656749211165
+TWN,county_city,Penghu County,1994,Predicted,
+TWN,county_city,Penghu County,1995,Predicted,
+TWN,county_city,Penghu County,1996,Predicted,
+TWN,county_city,Penghu County,1997,Predicted,
+TWN,county_city,Penghu County,1998,Predicted,
+TWN,county_city,Penghu County,1999,Predicted,
+TWN,county_city,Penghu County,2000,Predicted,
+TWN,county_city,Penghu County,2001,Predicted,
+TWN,county_city,Penghu County,2002,Predicted,
+TWN,county_city,Penghu County,2003,Predicted,
+TWN,county_city,Penghu County,2004,Predicted,
+TWN,county_city,Penghu County,2005,Predicted,
+TWN,county_city,Penghu County,2006,Predicted,
+TWN,county_city,Penghu County,2007,Predicted,
+TWN,county_city,Penghu County,2008,Predicted,
+TWN,county_city,Penghu County,2009,Predicted,
+TWN,county_city,Penghu County,2010,Predicted,
+TWN,county_city,Penghu County,2011,Predicted,
+TWN,county_city,Penghu County,2012,Predicted,
+TWN,county_city,Penghu County,2013,Predicted,
+TWN,county_city,Pingtung County,1994,Predicted,0.340390732619397
+TWN,county_city,Pingtung County,1995,Predicted,0.372328213628034
+TWN,county_city,Pingtung County,1996,Predicted,0.394508582219447
+TWN,county_city,Pingtung County,1997,Predicted,0.427100928825107
+TWN,county_city,Pingtung County,1998,Predicted,0.415663657581368
+TWN,county_city,Pingtung County,1999,Predicted,0.442942564561371
+TWN,county_city,Pingtung County,2000,Predicted,0.428433640593318
+TWN,county_city,Pingtung County,2001,Predicted,0.426261665811518
+TWN,county_city,Pingtung County,2002,Predicted,0.422886694532648
+TWN,county_city,Pingtung County,2003,Predicted,0.412634600264141
+TWN,county_city,Pingtung County,2004,Predicted,0.454654546859246
+TWN,county_city,Pingtung County,2005,Predicted,0.425966431396481
+TWN,county_city,Pingtung County,2006,Predicted,0.421259831083375
+TWN,county_city,Pingtung County,2007,Predicted,0.470457430371694
+TWN,county_city,Pingtung County,2008,Predicted,0.447649976766931
+TWN,county_city,Pingtung County,2009,Predicted,0.37619317280629
+TWN,county_city,Pingtung County,2010,Predicted,0.399348413569428
+TWN,county_city,Pingtung County,2011,Predicted,0.411359382247038
+TWN,county_city,Pingtung County,2012,Predicted,0.409709703832883
+TWN,county_city,Pingtung County,2013,Predicted,0.432670552976457
+TWN,county_city,Taipei City,1994,Predicted,0.429386756109553
+TWN,county_city,Taipei City,1995,Predicted,0.585966720216577
+TWN,county_city,Taipei City,1996,Predicted,0.563186494865501
+TWN,county_city,Taipei City,1997,Predicted,0.552799672383807
+TWN,county_city,Taipei City,1998,Predicted,0.493666769255195
+TWN,county_city,Taipei City,1999,Predicted,0.507577235981218
+TWN,county_city,Taipei City,2000,Predicted,0.487431938451917
+TWN,county_city,Taipei City,2001,Predicted,0.517424615795085
+TWN,county_city,Taipei City,2002,Predicted,0.462268103271456
+TWN,county_city,Taipei City,2003,Predicted,0.552664803127432
+TWN,county_city,Taipei City,2004,Predicted,0.551028326979304
+TWN,county_city,Taipei City,2005,Predicted,0.55866581086381
+TWN,county_city,Taipei City,2006,Predicted,0.453456496146211
+TWN,county_city,Taipei City,2007,Predicted,0.391265029924845
+TWN,county_city,Taipei City,2008,Predicted,0.484436420013293
+TWN,county_city,Taipei City,2009,Predicted,0.483365484954089
+TWN,county_city,Taipei City,2010,Predicted,0.466376055744668
+TWN,county_city,Taipei City,2011,Predicted,0.473292026276391
+TWN,county_city,Taipei City,2012,Predicted,0.468871904922644
+TWN,county_city,Taipei City,2013,Predicted,0.448883732480387
+TWN,county_city,Taitung County,1994,Predicted,0.397491011958727
+TWN,county_city,Taitung County,1995,Predicted,0.431330694264182
+TWN,county_city,Taitung County,1996,Predicted,0.429201573547994
+TWN,county_city,Taitung County,1997,Predicted,0.412446686290127
+TWN,county_city,Taitung County,1998,Predicted,0.403899655218067
+TWN,county_city,Taitung County,1999,Predicted,0.403919897537415
+TWN,county_city,Taitung County,2000,Predicted,0.405551895144156
+TWN,county_city,Taitung County,2001,Predicted,0.418034589399376
+TWN,county_city,Taitung County,2002,Predicted,0.419409993950171
+TWN,county_city,Taitung County,2003,Predicted,0.484821107261175
+TWN,county_city,Taitung County,2004,Predicted,0.488362661075683
+TWN,county_city,Taitung County,2005,Predicted,0.487845601445758
+TWN,county_city,Taitung County,2006,Predicted,0.474146467376239
+TWN,county_city,Taitung County,2007,Predicted,0.463355241452689
+TWN,county_city,Taitung County,2008,Predicted,0.477777148423156
+TWN,county_city,Taitung County,2009,Predicted,0.511757871562214
+TWN,county_city,Taitung County,2010,Predicted,0.50246471643492
+TWN,county_city,Taitung County,2011,Predicted,0.507995684884579
+TWN,county_city,Taitung County,2012,Predicted,0.479285126763635
+TWN,county_city,Taitung County,2013,Predicted,0.475298264868111
+TWN,county_city,Taoyuan County,1994,Predicted,0.392157647753206
+TWN,county_city,Taoyuan County,1995,Predicted,0.564245195794196
+TWN,county_city,Taoyuan County,1996,Predicted,0.532570855386229
+TWN,county_city,Taoyuan County,1997,Predicted,0.514934939993377
+TWN,county_city,Taoyuan County,1998,Predicted,0.482963791390657
+TWN,county_city,Taoyuan County,1999,Predicted,0.487741609298679
+TWN,county_city,Taoyuan County,2000,Predicted,0.462902196931486
+TWN,county_city,Taoyuan County,2001,Predicted,0.487586108762704
+TWN,county_city,Taoyuan County,2002,Predicted,0.442416843176475
+TWN,county_city,Taoyuan County,2003,Predicted,0.547726750725557
+TWN,county_city,Taoyuan County,2004,Predicted,0.551618028515455
+TWN,county_city,Taoyuan County,2005,Predicted,0.552131068788748
+TWN,county_city,Taoyuan County,2006,Predicted,0.483601944068785
+TWN,county_city,Taoyuan County,2007,Predicted,0.424452220616036
+TWN,county_city,Taoyuan County,2008,Predicted,0.475551247864624
+TWN,county_city,Taoyuan County,2009,Predicted,0.498707310440249
+TWN,county_city,Taoyuan County,2010,Predicted,0.46284480179591
+TWN,county_city,Taoyuan County,2011,Predicted,0.457737587543267
+TWN,county_city,Taoyuan County,2012,Predicted,0.45313943668109
+TWN,county_city,Taoyuan County,2013,Predicted,0.422437086456754
+TWN,county_city,Yunlin County,1994,Predicted,0.424080479509364
+TWN,county_city,Yunlin County,1995,Predicted,0.465073455724353
+TWN,county_city,Yunlin County,1996,Predicted,0.464465489780467
+TWN,county_city,Yunlin County,1997,Predicted,0.473106628309627
+TWN,county_city,Yunlin County,1998,Predicted,0.477795476779029
+TWN,county_city,Yunlin County,1999,Predicted,0.485304535405786
+TWN,county_city,Yunlin County,2000,Predicted,0.4579387303531
+TWN,county_city,Yunlin County,2001,Predicted,0.454048419824444
+TWN,county_city,Yunlin County,2002,Predicted,0.446615230675748
+TWN,county_city,Yunlin County,2003,Predicted,0.442240050209268
+TWN,county_city,Yunlin County,2004,Predicted,0.45396885519556
+TWN,county_city,Yunlin County,2005,Predicted,0.430097411237582
+TWN,county_city,Yunlin County,2006,Predicted,0.458543001941012
+TWN,county_city,Yunlin County,2007,Predicted,0.484154808931142
+TWN,county_city,Yunlin County,2008,Predicted,0.470514319422345
+TWN,county_city,Yunlin County,2009,Predicted,0.402354492613531
+TWN,county_city,Yunlin County,2010,Predicted,0.411579160838366
+TWN,county_city,Yunlin County,2011,Predicted,0.427330436164748
+TWN,county_city,Yunlin County,2012,Predicted,0.412004508902963
+TWN,county_city,Yunlin County,2013,Predicted,0.415374871390419
+CAN,province,Alberta,2013,Observed,0.26
+CAN,province,Alberta,2015,Observed,0.25
+CAN,province,Alberta,2017,Observed,0.31
+CAN,province,Alberta,2019,Observed,0.33
+CAN,province,British Columbia,2013,Observed,0.21
+CAN,province,British Columbia,2015,Observed,0.25
+CAN,province,British Columbia,2017,Observed,0.3
+CAN,province,British Columbia,2019,Observed,0.33
+CAN,province,Manitoba,2013,Observed,0.8
+CAN,province,Manitoba,2015,Observed,0.81
+CAN,province,Manitoba,2017,Observed,0.82
+CAN,province,Manitoba,2019,Observed,0.85
+CAN,province,New Brunswick,2013,Observed,0.41
+CAN,province,New Brunswick,2015,Observed,0.41
+CAN,province,New Brunswick,2017,Observed,0.47
+CAN,province,New Brunswick,2019,Observed,0.58
+CAN,province,Newfoundland and Labrador,2013,Observed,0.09
+CAN,province,Newfoundland and Labrador,2015,Observed,0.09
+CAN,province,Newfoundland and Labrador,2017,Observed,0.18
+CAN,province,Newfoundland and Labrador,2019,Observed,0.18
+CAN,province,Nova Scotia,2013,Observed,0.28
+CAN,province,Nova Scotia,2015,Observed,0.32
+CAN,province,Nova Scotia,2017,Observed,0.34
+CAN,province,Nova Scotia,2019,Observed,0.36
+CAN,province,Ontario,2013,Observed,0.78
+CAN,province,Ontario,2015,Observed,0.83
+CAN,province,Ontario,2017,Observed,0.83
+CAN,province,Ontario,2019,Observed,0.82
+CAN,province,Prince Edward Island,2013,Observed,0.23
+CAN,province,Prince Edward Island,2015,Observed,0.32
+CAN,province,Prince Edward Island,2017,Observed,0.25
+CAN,province,Prince Edward Island,2019,Observed,0.37
+CAN,province,Quebec,2013,Observed,0.54
+CAN,province,Quebec,2015,Observed,0.53
+CAN,province,Quebec,2017,Observed,0.56
+CAN,province,Quebec,2019,Observed,0.59
+CAN,province,Saskatchewan,2013,Observed,0.67
+CAN,province,Saskatchewan,2015,Observed,0.63
+CAN,province,Saskatchewan,2017,Observed,0.75
+CAN,province,Saskatchewan,2019,Observed,0.72
+ECU,province_or_special_code,Azuay,2019,Observed,0.00964
+ECU,province_or_special_code,Canar,2019,Observed,0.017885
+ECU,province_or_special_code,Carchi,2019,Observed,0
+ECU,province_or_special_code,Chimborazo,2019,Observed,0.006955
+ECU,province_or_special_code,Cotopaxi,2019,Observed,0.014303
+ECU,province_or_special_code,Galapagos,2019,Observed,0.129993
+ECU,province_or_special_code,Imbabura,2019,Observed,0
+ECU,province_or_special_code,Loja,2019,Observed,0.008646
+ECU,province_or_special_code,Pastaza,2019,Observed,0
+ECU,province_or_special_code,Pichincha,2019,Observed,0.010701
+ECU,province_or_special_code,Santo Domingo de los Tsachilas,2019,Observed,0.030489
+ECU,province_or_special_code,Tungurahua,2019,Observed,0.012493
+JOR,governorate,Ajlun,2015,Observed,0.052
+JOR,governorate,Aqaba,2015,Observed,0.694
+JPN,prefecture,三重県,1994,Observed,0.916
+JPN,prefecture,三重県,1999,Observed,0.946
+JPN,prefecture,三重県,2004,Observed,0.967
+JPN,prefecture,三重県,2009,Observed,0.964
+JPN,prefecture,三重県,2014,Observed,0.98
+JPN,prefecture,京都府,1994,Observed,0.945
+JPN,prefecture,京都府,1999,Observed,0.965
+JPN,prefecture,京都府,2004,Observed,0.95
+JPN,prefecture,京都府,2009,Observed,0.975
+JPN,prefecture,京都府,2014,Observed,0.977
+JPN,prefecture,兵庫県,1994,Observed,0.919
+JPN,prefecture,兵庫県,1999,Observed,0.943
+JPN,prefecture,兵庫県,2004,Observed,0.948
+JPN,prefecture,兵庫県,2009,Observed,0.968
+JPN,prefecture,兵庫県,2014,Observed,0.968
+JPN,prefecture,和歌山県,1994,Observed,0.936
+JPN,prefecture,和歌山県,1999,Observed,0.96
+JPN,prefecture,和歌山県,2004,Observed,0.954
+JPN,prefecture,和歌山県,2009,Observed,0.962
+JPN,prefecture,和歌山県,2014,Observed,0.982
+JPN,prefecture,埼玉県,1994,Observed,0.932
+JPN,prefecture,埼玉県,1999,Observed,0.959
+JPN,prefecture,埼玉県,2004,Observed,0.964
+JPN,prefecture,埼玉県,2009,Observed,0.962
+JPN,prefecture,埼玉県,2014,Observed,0.964
+JPN,prefecture,大阪府,1994,Observed,0.978
+JPN,prefecture,大阪府,1999,Observed,0.973
+JPN,prefecture,大阪府,2004,Observed,0.977
+JPN,prefecture,大阪府,2009,Observed,0.974
+JPN,prefecture,大阪府,2014,Observed,0.977
+JPN,prefecture,奈良県,1994,Observed,0.927
+JPN,prefecture,奈良県,1999,Observed,0.931
+JPN,prefecture,奈良県,2004,Observed,0.956
+JPN,prefecture,奈良県,2009,Observed,0.946
+JPN,prefecture,奈良県,2014,Observed,0.969
+JPN,prefecture,徳島県,1994,Observed,0.923
+JPN,prefecture,徳島県,1999,Observed,0.949
+JPN,prefecture,徳島県,2004,Observed,0.954
+JPN,prefecture,徳島県,2009,Observed,0.958
+JPN,prefecture,徳島県,2014,Observed,0.973
+JPN,prefecture,愛知県,1994,Observed,0.93
+JPN,prefecture,愛知県,1999,Observed,0.951
+JPN,prefecture,愛知県,2004,Observed,0.968
+JPN,prefecture,愛知県,2009,Observed,0.963
+JPN,prefecture,愛知県,2014,Observed,0.972
+JPN,prefecture,福岡県,1994,Observed,0.903
+JPN,prefecture,福岡県,1999,Observed,0.937
+JPN,prefecture,福岡県,2004,Observed,0.944
+JPN,prefecture,福岡県,2009,Observed,0.96
+JPN,prefecture,福岡県,2014,Observed,0.955
+JPN,prefecture,香川県,1994,Observed,0.897
+JPN,prefecture,香川県,1999,Observed,0.932
+JPN,prefecture,香川県,2004,Observed,0.961
+JPN,prefecture,香川県,2009,Observed,0.959
+JPN,prefecture,香川県,2014,Observed,0.98
+JPN,region,近畿地方,1994,Observed,0.949
+JPN,region,近畿地方,1999,Observed,0.96
+JPN,region,近畿地方,2004,Observed,0.961
+JPN,region,近畿地方,2009,Observed,0.97
+JPN,region,近畿地方,2014,Observed,0.973
+TWN,county_city,Chiayi City,1994,Observed,0.63652839896
+TWN,county_city,Chiayi City,1995,Observed,0.71571544875
+TWN,county_city,Chiayi City,1996,Observed,0.74651440352
+TWN,county_city,Chiayi City,1997,Observed,0.82280743565
+TWN,county_city,Chiayi City,1998,Observed,0.78117897635
+TWN,county_city,Chiayi City,1999,Observed,0.80723616803
+TWN,county_city,Chiayi City,2000,Observed,0.79584591477
+TWN,county_city,Chiayi City,2001,Observed,0.82999456696
+TWN,county_city,Chiayi City,2002,Observed,0.84344584984
+TWN,county_city,Chiayi City,2003,Observed,0.88843728147
+TWN,county_city,Chiayi City,2004,Observed,0.83767978099
+TWN,county_city,Chiayi City,2005,Observed,0.88894317133
+TWN,county_city,Chiayi City,2006,Observed,0.87405181284
+TWN,county_city,Chiayi City,2007,Observed,0.88710935681
+TWN,county_city,Chiayi City,2008,Observed,0.90217123487
+TWN,county_city,Chiayi City,2009,Observed,0.92495373573
+TWN,county_city,Chiayi City,2010,Observed,0.91312167958
+TWN,county_city,Chiayi City,2011,Observed,0.91946799402
+TWN,county_city,Chiayi City,2012,Observed,0.90337540287
+TWN,county_city,Chiayi City,2013,Observed,0.94509788021
+TWN,county_city,Chiayi County,1994,Observed,0.42544788214
+TWN,county_city,Chiayi County,1995,Observed,0.43634451377
+TWN,county_city,Chiayi County,1996,Observed,0.42074461375
+TWN,county_city,Chiayi County,1997,Observed,0.53479355799
+TWN,county_city,Chiayi County,1998,Observed,0.50761100503
+TWN,county_city,Chiayi County,1999,Observed,0.56135569393
+TWN,county_city,Chiayi County,2000,Observed,0.56128272371
+TWN,county_city,Chiayi County,2001,Observed,0.63793975998
+TWN,county_city,Chiayi County,2002,Observed,0.67678083612
+TWN,county_city,Chiayi County,2003,Observed,0.68481363802
+TWN,county_city,Chiayi County,2004,Observed,0.6665984408
+TWN,county_city,Chiayi County,2005,Observed,0.65582335515
+TWN,county_city,Chiayi County,2006,Observed,0.7206577185
+TWN,county_city,Chiayi County,2007,Observed,0.70752080007
+TWN,county_city,Chiayi County,2008,Observed,0.72282064293
+TWN,county_city,Chiayi County,2009,Observed,0.71818436336
+TWN,county_city,Chiayi County,2010,Observed,0.76338656154
+TWN,county_city,Chiayi County,2011,Observed,0.76529992382
+TWN,county_city,Chiayi County,2012,Observed,0.78260344017
+TWN,county_city,Chiayi County,2013,Observed,0.82001331377
+TWN,county_city,Hsinchu City,1994,Observed,0.75231271852
+TWN,county_city,Hsinchu City,1995,Observed,0.77593425166
+TWN,county_city,Hsinchu City,1996,Observed,0.77213468936
+TWN,county_city,Hsinchu City,1997,Observed,0.82135755741
+TWN,county_city,Hsinchu City,1998,Observed,0.82936261174
+TWN,county_city,Hsinchu City,1999,Observed,0.85848722584
+TWN,county_city,Hsinchu City,2000,Observed,0.8731884058
+TWN,county_city,Hsinchu City,2001,Observed,0.87385553492
+TWN,county_city,Hsinchu City,2002,Observed,0.91907050274
+TWN,county_city,Hsinchu City,2003,Observed,0.92256928103
+TWN,county_city,Hsinchu City,2004,Observed,0.9171136057
+TWN,county_city,Hsinchu City,2005,Observed,0.93218746357
+TWN,county_city,Hsinchu City,2006,Observed,0.94680967961
+TWN,county_city,Hsinchu City,2007,Observed,0.93633609341
+TWN,county_city,Hsinchu City,2008,Observed,0.95744765288
+TWN,county_city,Hsinchu City,2009,Observed,0.94036265401
+TWN,county_city,Hsinchu City,2010,Observed,0.95319155862
+TWN,county_city,Hsinchu City,2011,Observed,0.96051589534
+TWN,county_city,Hsinchu City,2012,Observed,0.9437202288
+TWN,county_city,Hsinchu City,2013,Observed,0.95645953697
+TWN,county_city,Hsinchu County,1994,Observed,0.54034020927
+TWN,county_city,Hsinchu County,1995,Observed,0.56281906292
+TWN,county_city,Hsinchu County,1996,Observed,0.65495612346
+TWN,county_city,Hsinchu County,1997,Observed,0.62963106909
+TWN,county_city,Hsinchu County,1998,Observed,0.70742967375
+TWN,county_city,Hsinchu County,1999,Observed,0.71979844484
+TWN,county_city,Hsinchu County,2000,Observed,0.72225577467
+TWN,county_city,Hsinchu County,2001,Observed,0.7543088229
+TWN,county_city,Hsinchu County,2002,Observed,0.77993687082
+TWN,county_city,Hsinchu County,2003,Observed,0.8029062845
+TWN,county_city,Hsinchu County,2004,Observed,0.83025231169
+TWN,county_city,Hsinchu County,2005,Observed,0.85036614141
+TWN,county_city,Hsinchu County,2006,Observed,0.84536029718
+TWN,county_city,Hsinchu County,2007,Observed,0.82317417762
+TWN,county_city,Hsinchu County,2008,Observed,0.8740398308
+TWN,county_city,Hsinchu County,2009,Observed,0.88409987009
+TWN,county_city,Hsinchu County,2010,Observed,0.87258110092
+TWN,county_city,Hsinchu County,2011,Observed,0.89289899763
+TWN,county_city,Hsinchu County,2012,Observed,0.89163563083
+TWN,county_city,Hsinchu County,2013,Observed,0.8885874257
+TWN,county_city,Keelung City,1994,Observed,0.61759526097
+TWN,county_city,Keelung City,1995,Observed,0.68718643143
+TWN,county_city,Keelung City,1996,Observed,0.73550161425
+TWN,county_city,Keelung City,1997,Observed,0.7643692179
+TWN,county_city,Keelung City,1998,Observed,0.74694457839
+TWN,county_city,Keelung City,1999,Observed,0.83453635977
+TWN,county_city,Keelung City,2000,Observed,0.8475400748
+TWN,county_city,Keelung City,2001,Observed,0.81294225671
+TWN,county_city,Keelung City,2002,Observed,0.83601998126
+TWN,county_city,Keelung City,2003,Observed,0.81578202467
+TWN,county_city,Keelung City,2004,Observed,0.91635865612
+TWN,county_city,Keelung City,2005,Observed,0.87256556626
+TWN,county_city,Keelung City,2006,Observed,0.87304520937
+TWN,county_city,Keelung City,2007,Observed,0.84121115265
+TWN,county_city,Keelung City,2008,Observed,0.89624011606
+TWN,county_city,Keelung City,2009,Observed,0.86217703421
+TWN,county_city,Keelung City,2010,Observed,0.88403613751
+TWN,county_city,Keelung City,2011,Observed,0.9035667819
+TWN,county_city,Keelung City,2012,Observed,0.87495183079
+TWN,county_city,Keelung City,2013,Observed,0.90004512414
+TWN,county_city,Miaoli County,1994,Observed,0.39879687475
+TWN,county_city,Miaoli County,1995,Observed,0.44794045899
+TWN,county_city,Miaoli County,1996,Observed,0.53153602175
+TWN,county_city,Miaoli County,1997,Observed,0.54916733339
+TWN,county_city,Miaoli County,1998,Observed,0.62928545064
+TWN,county_city,Miaoli County,1999,Observed,0.66744926101
+TWN,county_city,Miaoli County,2000,Observed,0.62162928536
+TWN,county_city,Miaoli County,2001,Observed,0.70787136661
+TWN,county_city,Miaoli County,2002,Observed,0.69452105338
+TWN,county_city,Miaoli County,2003,Observed,0.76416376991
+TWN,county_city,Miaoli County,2004,Observed,0.72372118382
+TWN,county_city,Miaoli County,2005,Observed,0.75492722073
+TWN,county_city,Miaoli County,2006,Observed,0.77570343361
+TWN,county_city,Miaoli County,2007,Observed,0.78086759786
+TWN,county_city,Miaoli County,2008,Observed,0.79771199213
+TWN,county_city,Miaoli County,2009,Observed,0.84605958695
+TWN,county_city,Miaoli County,2010,Observed,0.82090268535
+TWN,county_city,Miaoli County,2011,Observed,0.79023561832
+TWN,county_city,Miaoli County,2012,Observed,0.82837731723
+TWN,county_city,Miaoli County,2013,Observed,0.81664428336
+TWN,county_city,Penghu County,1994,Observed,0.47310412897
+TWN,county_city,Penghu County,1995,Observed,0.43241718385
+TWN,county_city,Penghu County,1996,Observed,0.60434851611
+TWN,county_city,Penghu County,1997,Observed,0.43514660494
+TWN,county_city,Penghu County,1998,Observed,0.58440183063
+TWN,county_city,Penghu County,1999,Observed,0.45773577914
+TWN,county_city,Penghu County,2000,Observed,0.58809123474
+TWN,county_city,Penghu County,2001,Observed,0.60404232191
+TWN,county_city,Penghu County,2002,Observed,0.69876167753
+TWN,county_city,Penghu County,2003,Observed,0.79580802729
+TWN,county_city,Penghu County,2004,Observed,0.77738467642
+TWN,county_city,Penghu County,2005,Observed,0.7689520237
+TWN,county_city,Penghu County,2006,Observed,0.7706640279
+TWN,county_city,Penghu County,2007,Observed,0.73530348099
+TWN,county_city,Penghu County,2008,Observed,0.77931842803
+TWN,county_city,Penghu County,2009,Observed,0.83461920817
+TWN,county_city,Penghu County,2010,Observed,0.86528128983
+TWN,county_city,Penghu County,2011,Observed,0.83579278894
+TWN,county_city,Penghu County,2012,Observed,0.86787967399
+TWN,county_city,Penghu County,2013,Observed,0.86645102468
+TWN,county_city,Pingtung County,1994,Observed,0.5309022929
+TWN,county_city,Pingtung County,1995,Observed,0.59810871584
+TWN,county_city,Pingtung County,1996,Observed,0.67423396226
+TWN,county_city,Pingtung County,1997,Observed,0.68231337868
+TWN,county_city,Pingtung County,1998,Observed,0.73905372228
+TWN,county_city,Pingtung County,1999,Observed,0.744060484
+TWN,county_city,Pingtung County,2000,Observed,0.81812373635
+TWN,county_city,Pingtung County,2001,Observed,0.78243041599
+TWN,county_city,Pingtung County,2002,Observed,0.78209164012
+TWN,county_city,Pingtung County,2003,Observed,0.803119303
+TWN,county_city,Pingtung County,2004,Observed,0.82514913388
+TWN,county_city,Pingtung County,2005,Observed,0.80689313755
+TWN,county_city,Pingtung County,2006,Observed,0.83117221475
+TWN,county_city,Pingtung County,2007,Observed,0.85222677407
+TWN,county_city,Pingtung County,2008,Observed,0.80395957296
+TWN,county_city,Pingtung County,2009,Observed,0.86240269862
+TWN,county_city,Pingtung County,2010,Observed,0.82318911191
+TWN,county_city,Pingtung County,2011,Observed,0.84476400578
+TWN,county_city,Pingtung County,2012,Observed,0.87368182783
+TWN,county_city,Pingtung County,2013,Observed,0.84508969415
+TWN,county_city,Taipei City,1994,Observed,0.88110546373
+TWN,county_city,Taipei City,1995,Observed,0.85646907582
+TWN,county_city,Taipei City,1996,Observed,0.88061882374
+TWN,county_city,Taipei City,1997,Observed,0.8836789615
+TWN,county_city,Taipei City,1998,Observed,0.88982047011
+TWN,county_city,Taipei City,1999,Observed,0.91005554259
+TWN,county_city,Taipei City,2000,Observed,0.9228270837
+TWN,county_city,Taipei City,2001,Observed,0.91958659092
+TWN,county_city,Taipei City,2002,Observed,0.91517439235
+TWN,county_city,Taipei City,2003,Observed,0.93019908511
+TWN,county_city,Taipei City,2004,Observed,0.93649108263
+TWN,county_city,Taipei City,2005,Observed,0.94396739908
+TWN,county_city,Taipei City,2006,Observed,0.93964193912
+TWN,county_city,Taipei City,2007,Observed,0.94607356175
+TWN,county_city,Taipei City,2008,Observed,0.93990398485
+TWN,county_city,Taipei City,2009,Observed,0.93603967514
+TWN,county_city,Taipei City,2010,Observed,0.94749468457
+TWN,county_city,Taipei City,2011,Observed,0.94688834556
+TWN,county_city,Taipei City,2012,Observed,0.95437918592
+TWN,county_city,Taipei City,2013,Observed,0.94759011245
+TWN,county_city,Taitung County,1994,Observed,0.27820328949
+TWN,county_city,Taitung County,1995,Observed,0.3833597654
+TWN,county_city,Taitung County,1996,Observed,0.41813199695
+TWN,county_city,Taitung County,1997,Observed,0.42000029041
+TWN,county_city,Taitung County,1998,Observed,0.50055123675
+TWN,county_city,Taitung County,1999,Observed,0.41198219692
+TWN,county_city,Taitung County,2000,Observed,0.5097057241
+TWN,county_city,Taitung County,2001,Observed,0.57049149918
+TWN,county_city,Taitung County,2002,Observed,0.63090126161
+TWN,county_city,Taitung County,2003,Observed,0.55763246042
+TWN,county_city,Taitung County,2004,Observed,0.57776029057
+TWN,county_city,Taitung County,2005,Observed,0.64005877368
+TWN,county_city,Taitung County,2006,Observed,0.6150224691
+TWN,county_city,Taitung County,2007,Observed,0.74289524639
+TWN,county_city,Taitung County,2008,Observed,0.60088408642
+TWN,county_city,Taitung County,2009,Observed,0.64703578242
+TWN,county_city,Taitung County,2010,Observed,0.64743107159
+TWN,county_city,Taitung County,2011,Observed,0.67937570439
+TWN,county_city,Taitung County,2012,Observed,0.67681706988
+TWN,county_city,Taitung County,2013,Observed,0.68333083732
+TWN,county_city,Taoyuan County,1994,Observed,0.59786124532
+TWN,county_city,Taoyuan County,1995,Observed,0.65731515002
+TWN,county_city,Taoyuan County,1996,Observed,0.67558611269
+TWN,county_city,Taoyuan County,1997,Observed,0.71720507604
+TWN,county_city,Taoyuan County,1998,Observed,0.73633315239
+TWN,county_city,Taoyuan County,1999,Observed,0.79619688397
+TWN,county_city,Taoyuan County,2000,Observed,0.81510336394
+TWN,county_city,Taoyuan County,2001,Observed,0.82501075723
+TWN,county_city,Taoyuan County,2002,Observed,0.85903733107
+TWN,county_city,Taoyuan County,2003,Observed,0.8782277328
+TWN,county_city,Taoyuan County,2004,Observed,0.9092477588
+TWN,county_city,Taoyuan County,2005,Observed,0.88478148168
+TWN,county_city,Taoyuan County,2006,Observed,0.89005436265
+TWN,county_city,Taoyuan County,2007,Observed,0.90943209701
+TWN,county_city,Taoyuan County,2008,Observed,0.90242805383
+TWN,county_city,Taoyuan County,2009,Observed,0.88464676653
+TWN,county_city,Taoyuan County,2010,Observed,0.91708213927
+TWN,county_city,Taoyuan County,2011,Observed,0.89934963978
+TWN,county_city,Taoyuan County,2012,Observed,0.92705947328
+TWN,county_city,Taoyuan County,2013,Observed,0.90214320283
+TWN,county_city,Yunlin County,1994,Observed,0.36674077023
+TWN,county_city,Yunlin County,1995,Observed,0.43512155654
+TWN,county_city,Yunlin County,1996,Observed,0.52998720746
+TWN,county_city,Yunlin County,1997,Observed,0.62506844987
+TWN,county_city,Yunlin County,1998,Observed,0.61557661436
+TWN,county_city,Yunlin County,1999,Observed,0.72289378507
+TWN,county_city,Yunlin County,2000,Observed,0.65498226655
+TWN,county_city,Yunlin County,2001,Observed,0.72551040598
+TWN,county_city,Yunlin County,2002,Observed,0.76347522585
+TWN,county_city,Yunlin County,2003,Observed,0.8034337158
+TWN,county_city,Yunlin County,2004,Observed,0.76726783385
+TWN,county_city,Yunlin County,2005,Observed,0.79843789966
+TWN,county_city,Yunlin County,2006,Observed,0.82531909365
+TWN,county_city,Yunlin County,2007,Observed,0.81626947496
+TWN,county_city,Yunlin County,2008,Observed,0.83452230042
+TWN,county_city,Yunlin County,2009,Observed,0.80477817356
+TWN,county_city,Yunlin County,2010,Observed,0.86044412969
+TWN,county_city,Yunlin County,2011,Observed,0.90219362658
+TWN,county_city,Yunlin County,2012,Observed,0.86065602721
+TWN,county_city,Yunlin County,2013,Observed,0.9005787115

@@ -1,0 +1,8 @@
+metric,value,notes
+matched_validation_rows,881,Matched observed-vs-predicted rows
+matched_countries,9,Countries with matched validation rows
+focus_countries,6,Countries selected for deep-dive diagnostics
+mean_country_range_ratio,0.300152018999211,Average predicted range / observed range
+mean_country_normalized_cor,0.419387364973668,Average normalized trajectory correlation
+grouped_country_cv_auc_mean,0.72694682500594,Grouped-country CV mean AUC
+within_country_test_auc,0.948963866254753,Within-country test AUC

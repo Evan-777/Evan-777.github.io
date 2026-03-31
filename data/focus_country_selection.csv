@@ -1,0 +1,7 @@
+country_iso3,reason,matched_rows,country_mae,country_bias,geography_groups
+CAN,top_matched_rows,44,0.19265359326061,-0.0499951469219067,"admin1, country"
+ECU,top_country_mae; top_matched_rows,25,0.288407389125611,0.288407389125611,"admin1, country"
+JOR,top_country_mae,3,0.31783095473571,0.172082891330208,"admin1, country"
+JPN,forced_focus; top_country_mae; top_matched_rows,290,0.34929593743897,-0.321263359914536,"admin1, country"
+TWN,forced_focus; top_country_mae; top_matched_rows,488,0.318263826366283,-0.308044390552876,"admin2, country"
+USA,forced_focus,7,0.237622051896909,-0.237622051896909,country

@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.36">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Training Audit – V2 RF Prediction Diagnostics</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-845c23b38eaddc0f92fda52bfe77a8c8.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-a0f9fd0d421825b736dc1bbcbcba2219.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<link href="site_libs/htmltools-fill-0.5.8.1/fill.css" rel="stylesheet">
+
+<script src="site_libs/htmlwidgets-1.6.4/htmlwidgets.js"></script>
+
+<link href="site_libs/datatables-css-0.0.0/datatables-crosstalk.css" rel="stylesheet">
+
+<script src="site_libs/datatables-binding-0.34.0/datatables.js"></script>
+
+<script src="site_libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
+
+<link href="site_libs/dt-core-1.13.6/css/jquery.dataTables.min.css" rel="stylesheet">
+
+<link href="site_libs/dt-core-1.13.6/css/jquery.dataTables.extra.css" rel="stylesheet">
+
+<script src="site_libs/dt-core-1.13.6/js/jquery.dataTables.min.js"></script>
+
+<link href="site_libs/crosstalk-1.2.2/css/crosstalk.min.css" rel="stylesheet">
+
+<script src="site_libs/crosstalk-1.2.2/js/crosstalk.min.js"></script>
+
+<script src="site_libs/plotly-binding-4.12.0/plotly.js"></script>
+
+<script src="site_libs/typedarray-0.1/typedarray.min.js"></script>
+
+<link href="site_libs/plotly-htmlwidgets-css-2.25.2/plotly-htmlwidgets.css" rel="stylesheet">
+
+<script src="site_libs/plotly-main-2.25.2/plotly-latest.min.js"></script>
+
+
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">V2 RF Prediction Diagnostics</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./index.html"> 
+<span class="menu-text">Summary</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link active" href="./training-audit.html" aria-current="page"> 
+<span class="menu-text">Training Audit</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./observed-comparison.html"> 
+<span class="menu-text">Observed Comparison</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./focus-countries.html"> 
+<span class="menu-text">Focus Countries</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#metrics-tables" id="toc-metrics-tables" class="nav-link active" data-scroll-target="#metrics-tables">Metrics Tables</a></li>
+  <li><a href="#ggacene-comparison" id="toc-ggacene-comparison" class="nav-link" data-scroll-target="#ggacene-comparison">ggACene Comparison</a></li>
+  <li><a href="#country-level-share-diagnostics" id="toc-country-level-share-diagnostics" class="nav-link" data-scroll-target="#country-level-share-diagnostics">Country-Level Share Diagnostics</a></li>
+  <li><a href="#static-audit-figures" id="toc-static-audit-figures" class="nav-link" data-scroll-target="#static-audit-figures">Static Audit Figures</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Training Audit</h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="metrics-tables" class="level2">
+<h2 class="anchored" data-anchor-id="metrics-tables">Metrics Tables</h2>
+<div class="cell">
+<div class="cell-output-display">
+<div class="datatables html-widget html-fill-item" id="htmlwidget-e9cc0b13a41c85eeaec3" style="width:100%;height:auto;"></div>
+<script type="application/json" data-for="htmlwidget-e9cc0b13a41c85eeaec3">{"x":{"filter":"none","vertical":false,"data":[["train","test"],[0.99962297759998,0.948963866254753],[0.985825020845558,0.89830265702213],[0.96106472127878,0.71446701732055],[0.999866968205401,0.779457125231339],[0.981579794079794,0.934241208842459],[0.55,0.55]],"container":"<table class=\"display\">\n  <thead>\n    <tr>\n      <th>split<\/th>\n      <th>auc<\/th>\n      <th>accuracy<\/th>\n      <th>kappa<\/th>\n      <th>sensitivity<\/th>\n      <th>specificity<\/th>\n      <th>threshold<\/th>\n    <\/tr>\n  <\/thead>\n<\/table>","options":{"columnDefs":[{"className":"dt-right","targets":[1,2,3,4,5,6]},{"name":"split","targets":0},{"name":"auc","targets":1},{"name":"accuracy","targets":2},{"name":"kappa","targets":3},{"name":"sensitivity","targets":4},{"name":"specificity","targets":5},{"name":"threshold","targets":6}],"order":[],"autoWidth":false,"orderClasses":false}},"evals":[],"jsHooks":[]}</script>
+</div>
+</div>
+<div class="cell">
+<div class="cell-output-display">
+<div class="datatables html-widget html-fill-item" id="htmlwidget-80371f3129b42e6a096e" style="width:100%;height:auto;"></div>
+<script type="application/json" data-for="htmlwidget-80371f3129b42e6a096e">{"x":{"filter":"none","vertical":false,"data":[[1,2,3,4,5],[1,5,4,6,4],[16266,7519,7512,7518,7529],[0.838014432094963,0.630255621869623,0.801610828745537,0.698594577660588,0.666258664658991],[0.947989671707857,0.828567628674026,0.30870607028754,0.75658419792498,0.758002390755745],[0.113468745941332,0.104563800119459,0.0401168577731413,0.204740502538217,0.113570429011649],[0.08831521739130439,0.0788880540946657,0.120048019207683,0.303384615384615,0.256472491909385],[0.988731487443657,0.989819004524887,0.963117192147531,0.881554386560326,0.85650723025584],[0.55,0.55,0.55,0.55,0.55]],"container":"<table class=\"display\">\n  <thead>\n    <tr>\n      <th>fold_id<\/th>\n      <th>n_countries<\/th>\n      <th>n_rows<\/th>\n      <th>auc<\/th>\n      <th>accuracy<\/th>\n      <th>kappa<\/th>\n      <th>sensitivity<\/th>\n      <th>specificity<\/th>\n      <th>threshold<\/th>\n    <\/tr>\n  <\/thead>\n<\/table>","options":{"columnDefs":[{"className":"dt-right","targets":[0,1,2,3,4,5,6,7,8]},{"name":"fold_id","targets":0},{"name":"n_countries","targets":1},{"name":"n_rows","targets":2},{"name":"auc","targets":3},{"name":"accuracy","targets":4},{"name":"kappa","targets":5},{"name":"sensitivity","targets":6},{"name":"specificity","targets":7},{"name":"threshold","targets":8}],"order":[],"autoWidth":false,"orderClasses":false}},"evals":[],"jsHooks":[]}</script>
+</div>
+</div>
+</section>
+<section id="ggacene-comparison" class="level2">
+<h2 class="anchored" data-anchor-id="ggacene-comparison">ggACene Comparison</h2>
+<div class="cell">
+<div class="cell-output-display">
+<div class="datatables html-widget html-fill-item" id="htmlwidget-92eb15af6dc51fb78e0c" style="width:100%;height:auto;"></div>
+<script type="application/json" data-for="htmlwidget-92eb15af6dc51fb78e0c">{"x":{"filter":"none","vertical":false,"data":[["training_auc","testing_auc","cv_best_kappa","train_rows","train_cols","test_rows","old_yes_share","new_yes_share","training_auc","testing_auc","cv_best_kappa","train_rows","train_cols","test_rows","old_yes_share","new_yes_share","within_country_train_auc","within_country_test_auc","within_country_train_accuracy","within_country_test_accuracy","within_country_train_kappa","within_country_test_kappa","within_country_train_sensitivity","within_country_test_sensitivity","within_country_train_specificity","within_country_test_specificity","within_country_train_threshold","within_country_test_threshold","grouped_country_cv_mean_auc","grouped_country_cv_mean_accuracy","grouped_country_cv_mean_kappa","grouped_country_cv_mean_sensitivity","grouped_country_cv_mean_specificity"],["ggACene jan24","ggACene jan24","ggACene jan24","ggACene jan24","ggACene jan24","ggACene jan24","ggACene jan24","ggACene jan24","ggACene v2_new_data","ggACene v2_new_data","ggACene v2_new_data","ggACene v2_new_data","ggACene v2_new_data","ggACene v2_new_data","ggACene v2_new_data","ggACene v2_new_data","gtma_global_gridded_ac V2","gtma_global_gridded_ac V2","gtma_global_gridded_ac V2","gtma_global_gridded_ac V2","gtma_global_gridded_ac V2","gtma_global_gridded_ac V2","gtma_global_gridded_ac V2","gtma_global_gridded_ac V2","gtma_global_gridded_ac V2","gtma_global_gridded_ac V2","gtma_global_gridded_ac V2","gtma_global_gridded_ac V2","gtma_global_gridded_ac V2","gtma_global_gridded_ac V2","gtma_global_gridded_ac V2","gtma_global_gridded_ac V2","gtma_global_gridded_ac V2"],[0.910946005117367,0.86662984673667,0.7326881151190699,323964,11,null,0.230692299144349,null,0.980536281191341,0.862739161918409,0.722648394329498,323534,11,138665,0.231802530800472,0.231802530800472,0.99962297759998,0.948963866254753,0.985825020845558,0.89830265702213,0.96106472127878,0.71446701732055,0.999866968205401,0.779457125231339,0.981579794079794,0.934241208842459,0.55,0.55,0.726946825005941,0.719969991870029,0.11529206707676,0.169421679597531,0.935945860186448],["within-country stratified split","within-country stratified split","within-country stratified split","within-country stratified split","within-country stratified split","within-country stratified split","within-country stratified split","within-country stratified split","within-country stratified split","within-country stratified split","within-country stratified split","within-country stratified split","within-country stratified split","within-country stratified split","within-country stratified split","within-country stratified split","within-country stratified split","within-country stratified split","within-country stratified split","within-country stratified split","within-country stratified split","within-country stratified split","within-country stratified split","within-country stratified split","within-country stratified split","within-country stratified split","within-country stratified split","within-country stratified split","grouped-by-country 5-fold CV","grouped-by-country 5-fold CV","grouped-by-country 5-fold CV","grouped-by-country 5-fold CV","grouped-by-country 5-fold CV"],["Legacy benchmark from ggACene","Legacy benchmark from ggACene","Legacy benchmark from ggACene","Legacy benchmark from ggACene","Legacy benchmark from ggACene","Legacy benchmark from ggACene","Legacy benchmark from ggACene","Legacy benchmark from ggACene","Updated ggACene benchmark","Updated ggACene benchmark","Updated ggACene benchmark","Updated ggACene benchmark","Updated ggACene benchmark","Updated ggACene benchmark","Updated ggACene benchmark","Updated ggACene benchmark","Current V2 bundle metrics","Current V2 bundle metrics","Current V2 bundle metrics","Current V2 bundle metrics","Current V2 bundle metrics","Current V2 bundle metrics","Current V2 bundle metrics","Current V2 bundle metrics","Current V2 bundle metrics","Current V2 bundle metrics","Current V2 bundle metrics","Current V2 bundle metrics","Fixed best tune; no retuning","Fixed best tune; no retuning","Fixed best tune; no retuning","Fixed best tune; no retuning","Fixed best tune; no retuning"]],"container":"<table class=\"display\">\n  <thead>\n    <tr>\n      <th>metric<\/th>\n      <th>model_label<\/th>\n      <th>value<\/th>\n      <th>split_scheme<\/th>\n      <th>notes<\/th>\n    <\/tr>\n  <\/thead>\n<\/table>","options":{"pageLength":20,"columnDefs":[{"className":"dt-right","targets":2},{"name":"metric","targets":0},{"name":"model_label","targets":1},{"name":"value","targets":2},{"name":"split_scheme","targets":3},{"name":"notes","targets":4}],"order":[],"autoWidth":false,"orderClasses":false,"lengthMenu":[10,20,25,50,100]}},"evals":[],"jsHooks":[]}</script>
+</div>
+</div>
+</section>
+<section id="country-level-share-diagnostics" class="level2">
+<h2 class="anchored" data-anchor-id="country-level-share-diagnostics">Country-Level Share Diagnostics</h2>
+<div class="cell">
+<div class="cell-output-display">
+<div class="plotly html-widget html-fill-item" id="htmlwidget-c941902ae82d271a0f40" style="width:100%;height:464px;"></div>
+<script type="application/json" data-for="htmlwidget-c941902ae82d271a0f40">{"x":{"visdat":{"d6bc4dc843":["function () ","plotlyVisDat"]},"cur_data":"d6bc4dc843","attrs":{"d6bc4dc843":{"x":{},"y":{},"text":{},"mode":"markers","color":{},"size":{},"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"scatter"}},"layout":{"height":520,"margin":{"b":40,"l":60,"t":25,"r":10},"xaxis":{"domain":[0,1],"automargin":true,"title":"Observed AC share"},"yaxis":{"domain":[0,1],"automargin":true,"title":"Predicted AC share"},"hovermode":"closest","showlegend":true},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false},"data":[{"x":[0,0.0022595746907206902,0.0408092335921693],"y":[0.012583439858673599,0.019264380962807501,0.083417322963315305],"text":["Tanzania","Ghana","Nigeria"],"mode":"markers","type":"scatter","name":"Africa","marker":{"color":"rgba(102,194,165,1)","size":[21.908730804995091,10.353888195013147,21.895178028605617],"sizemode":"area","line":{"color":"rgba(102,194,165,1)"}},"textfont":{"color":"rgba(102,194,165,1)","size":[21.908730804995091,10.353888195013147,21.895178028605617]},"error_y":{"color":"rgba(102,194,165,1)","width":[]},"error_x":{"color":"rgba(102,194,165,1)","width":[]},"line":{"color":"rgba(102,194,165,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":[0.15533391587958001,0.190711009296925,0.948601763678802,0.43351619453899998,0.31924046624850799],"y":[0.209843414798282,0.27223145166553803,0.97113129270887599,0.60010379592618202,0.469741127821514],"text":["Mexico","Brazil","United States","Argentina","Canada"],"mode":"markers","type":"scatter","name":"Americas","marker":{"color":"rgba(252,141,98,1)","size":[16.314956858524191,22.28173972318308,21.580086530586883,11.88984753092965,12.312650611678036],"sizemode":"area","line":{"color":"rgba(252,141,98,1)"}},"textfont":{"color":"rgba(252,141,98,1)","size":[16.314956858524191,22.28173972318308,21.580086530586883,11.88984753092965,12.312650611678036]},"error_y":{"color":"rgba(252,141,98,1)","width":[]},"error_x":{"color":"rgba(252,141,98,1)","width":[]},"line":{"color":"rgba(252,141,98,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":[0.039231522147306699,0.148849456325166,0.38125053245996399,0.083949031419796205,0.83526232005298395],"y":[0.078610081754308198,0.22731421879084199,0.46094789834439898,0.13762443697037299,0.82411524694140303],"text":["Indonesia","India","China","Pakistan","Japan"],"mode":"markers","type":"scatter","name":"Asia","marker":{"color":"rgba(141,160,203,1)","size":[20.557450828425377,56.376408567117437,100,16.706428999942968,15.661046621509454],"sizemode":"area","line":{"color":"rgba(141,160,203,1)"}},"textfont":{"color":"rgba(141,160,203,1)","size":[20.557450828425377,56.376408567117437,100,16.706428999942968,15.661046621509454]},"error_y":{"color":"rgba(141,160,203,1)","width":[]},"error_x":{"color":"rgba(141,160,203,1)","width":[]},"line":{"color":"rgba(141,160,203,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":[0.44365498093688899,0.046274459482621703,0.76176844141296196,0.175103175059517,0.090287694305810101,0.054941613715734097],"y":[0.61122313692959795,0.077641377407128495,0.68764522623566704,0.265963548145291,0.177139214381756,0.27213697442678098],"text":["Italy","Germany","Spain","France","Sweden","Netherlands"],"mode":"markers","type":"scatter","name":"Europe","marker":{"color":"rgba(231,138,195,1)","size":[15.664624010654901,12.394208022046852,13.389374253063734,15.77577920589987,10,10.514522503336741],"sizemode":"area","line":{"color":"rgba(231,138,195,1)"}},"textfont":{"color":"rgba(231,138,195,1)","size":[15.664624010654901,12.394208022046852,13.389374253063734,15.77577920589987,10,10.514522503336741]},"error_y":{"color":"rgba(231,138,195,1)","width":[]},"error_x":{"color":"rgba(231,138,195,1)","width":[]},"line":{"color":"rgba(231,138,195,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":[0.85919913243539103],"y":[0.71217453322888402],"text":"Australia","mode":"markers","type":"scatter","name":"Oceania","marker":{"color":"rgba(166,216,84,1)","size":[11.262616640649696],"sizemode":"area","line":{"color":"rgba(166,216,84,1)"}},"textfont":{"color":"rgba(166,216,84,1)","size":11.262616640649696},"error_y":{"color":"rgba(166,216,84,1)","width":11.262616640649696},"error_x":{"color":"rgba(166,216,84,1)","width":11.262616640649696},"line":{"color":"rgba(166,216,84,1)","width":11.262616640649696},"xaxis":"x","yaxis":"y","frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
+</div>
+</div>
+<div class="cell">
+<div class="cell-output-display">
+<div class="plotly html-widget html-fill-item" id="htmlwidget-3ec0c88c9711b7ec35e6" style="width:100%;height:464px;"></div>
+<script type="application/json" data-for="htmlwidget-3ec0c88c9711b7ec35e6">{"x":{"visdat":{"d6bc61a73930":["function () ","plotlyVisDat"]},"cur_data":"d6bc61a73930","attrs":{"d6bc61a73930":{"x":{},"y":{},"text":{},"mode":"markers","color":{},"size":{},"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"scatter"}},"layout":{"height":520,"margin":{"b":40,"l":60,"t":25,"r":10},"xaxis":{"domain":[0,1],"automargin":true,"title":"Observed AC share"},"yaxis":{"domain":[0,1],"automargin":true,"title":"Predicted AC share"},"hovermode":"closest","showlegend":true},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false},"data":[{"x":[0.0048307974328828801,0.038270581108456499,0.0027523288525221198],"y":[0.19666716457500999,0.11659675156715001,0.120869789958423],"text":["Ghana","Nigeria","Tanzania"],"mode":"markers","type":"scatter","name":"Africa","marker":{"color":"rgba(102,194,165,1)","size":[10.327826300686676,20.302037492093259,22.265443452646025],"sizemode":"area","line":{"color":"rgba(102,194,165,1)"}},"textfont":{"color":"rgba(102,194,165,1)","size":[10.327826300686676,20.302037492093259,22.265443452646025]},"error_y":{"color":"rgba(102,194,165,1)","width":[]},"error_x":{"color":"rgba(102,194,165,1)","width":[]},"line":{"color":"rgba(102,194,165,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":[0.42766288895822302,0.94895665636578896,0.32312979579503098,0.157617084556886,0.171048617595048],"y":[0.30189057279176001,0.43197162876835798,0.51466596168149104,0.38417000162546799,0.25486612051609597],"text":["Argentina","United States","Canada","Mexico","Brazil"],"mode":"markers","type":"scatter","name":"Americas","marker":{"color":"rgba(252,141,98,1)","size":[11.93406944994603,21.202385647816008,12.071460652868257,16.225305409100613,22.76804639504488],"sizemode":"area","line":{"color":"rgba(252,141,98,1)"}},"textfont":{"color":"rgba(252,141,98,1)","size":[11.93406944994603,21.202385647816008,12.071460652868257,16.225305409100613,22.76804639504488]},"error_y":{"color":"rgba(252,141,98,1)","width":[]},"error_x":{"color":"rgba(252,141,98,1)","width":[]},"line":{"color":"rgba(252,141,98,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":[0.042674978089316501,0.148838989537909,0.89863345087244895,0.34831722154309502,0.075275254102671801],"y":[0.21411511998983701,0.27698108789819398,0.78204893828489996,0.37864791559979699,0.57478048052650799],"text":["Indonesia","India","Japan","China","Pakistan"],"mode":"markers","type":"scatter","name":"Asia","marker":{"color":"rgba(141,160,203,1)","size":[20.612213394397635,55.423898770170261,14.810154631852717,100,16.670785327995091],"sizemode":"area","line":{"color":"rgba(141,160,203,1)"}},"textfont":{"color":"rgba(141,160,203,1)","size":[20.612213394397635,55.423898770170261,14.810154631852717,100,16.670785327995091]},"error_y":{"color":"rgba(141,160,203,1)","width":[]},"error_x":{"color":"rgba(141,160,203,1)","width":[]},"line":{"color":"rgba(141,160,203,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":[0.16207096236471599,0.66688976191192195,0.075219515057701497,0.038903329127020901,0.43216675135601301,0.086217134441285107],"y":[0.39907456755676002,0.44369127717366502,0.26024481752171402,0.22808010006528601,0.46861216440390002,0.153729972482847],"text":["France","Spain","Sweden","Germany","Italy","Netherlands"],"mode":"markers","type":"scatter","name":"Europe","marker":{"color":"rgba(231,138,195,1)","size":[15.747762955259688,13.477075432811329,10,12.704591360200686,15.736214450583303,10.362329919067697],"sizemode":"area","line":{"color":"rgba(231,138,195,1)"}},"textfont":{"color":"rgba(231,138,195,1)","size":[15.747762955259688,13.477075432811329,10,12.704591360200686,15.736214450583303,10.362329919067697]},"error_y":{"color":"rgba(231,138,195,1)","width":[]},"error_x":{"color":"rgba(231,138,195,1)","width":[]},"line":{"color":"rgba(231,138,195,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":[0.73887490608233197],"y":[0.606365767117507],"text":"Australia","mode":"markers","type":"scatter","name":"Oceania","marker":{"color":"rgba(166,216,84,1)","size":[11.460077595732887],"sizemode":"area","line":{"color":"rgba(166,216,84,1)"}},"textfont":{"color":"rgba(166,216,84,1)","size":11.460077595732887},"error_y":{"color":"rgba(166,216,84,1)","width":11.460077595732887},"error_x":{"color":"rgba(166,216,84,1)","width":11.460077595732887},"line":{"color":"rgba(166,216,84,1)","width":11.460077595732887},"xaxis":"x","yaxis":"y","frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
+</div>
+</div>
+</section>
+<section id="static-audit-figures" class="level2">
+<h2 class="anchored" data-anchor-id="static-audit-figures">Static Audit Figures</h2>
+<p><img src="assets/training_calibration_curve.png" class="img-fluid"></p>
+<p><img src="assets/training_probability_distribution.png" class="img-fluid"></p>
+<p><img src="assets/within_country_country_share_scatter.png" class="img-fluid"></p>
+<p><img src="assets/grouped_country_cv_country_share_scatter.png" class="img-fluid"></p>
+<p><img src="assets/grouped_country_cv_fold_metrics.png" class="img-fluid"></p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

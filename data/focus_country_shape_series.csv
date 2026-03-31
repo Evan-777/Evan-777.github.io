@@ -1,0 +1,733 @@
+country_iso3,admin_level,admin_name,year,series,value
+CAN,country,CAN,2013,Observed shape,0
+CAN,country,CAN,2015,Observed shape,0.333333333333332
+CAN,country,CAN,2017,Observed shape,0.833333333333333
+CAN,country,CAN,2019,Observed shape,1
+ECU,country,ECU,2019,Observed shape,0.5
+JOR,country,JOR,2015,Observed shape,0.5
+JPN,country,JPN,1994,Observed shape,0
+JPN,country,JPN,1999,Observed shape,0.457943925233644
+JPN,country,JPN,2004,Observed shape,0.710280373831775
+JPN,country,JPN,2009,Observed shape,0.822429906542056
+JPN,country,JPN,2014,Observed shape,1
+TWN,country,TWN,1980,Observed shape,0
+TWN,country,TWN,1981,Observed shape,0.0260721363540161
+TWN,country,TWN,1982,Observed shape,0.036527460069586
+TWN,country,TWN,1983,Observed shape,0.0704080027428251
+TWN,country,TWN,1984,Observed shape,0.112626335214557
+TWN,country,TWN,1985,Observed shape,0.12639030567556
+TWN,country,TWN,1986,Observed shape,0.146242186148161
+TWN,country,TWN,1987,Observed shape,0.188725210359527
+TWN,country,TWN,1988,Observed shape,0.26323593506669
+TWN,country,TWN,1989,Observed shape,0.361833608080608
+TWN,country,TWN,1990,Observed shape,0.43488852821978
+TWN,country,TWN,1991,Observed shape,0.502517267696441
+TWN,country,TWN,1992,Observed shape,0.552411660617579
+TWN,country,TWN,1993,Observed shape,0.612629031384468
+TWN,country,TWN,1994,Observed shape,0.656549229001952
+TWN,country,TWN,1995,Observed shape,0.697221625583256
+TWN,country,TWN,1996,Observed shape,0.757688902806242
+TWN,country,TWN,1997,Observed shape,0.786567204966936
+TWN,country,TWN,1998,Observed shape,0.817869274008875
+TWN,country,TWN,1999,Observed shape,0.853488896943841
+TWN,country,TWN,2000,Observed shape,0.86105678758021
+TWN,country,TWN,2001,Observed shape,0.87528501560022
+TWN,country,TWN,2002,Observed shape,0.909576546024307
+TWN,country,TWN,2003,Observed shape,0.928187367832791
+TWN,country,TWN,2004,Observed shape,0.943758414422441
+TWN,country,TWN,2005,Observed shape,0.943557512465637
+TWN,country,TWN,2006,Observed shape,0.967218103907437
+TWN,country,TWN,2007,Observed shape,0.969361001936934
+TWN,country,TWN,2008,Observed shape,0.968075718457848
+TWN,country,TWN,2009,Observed shape,0.978682133565174
+TWN,country,TWN,2010,Observed shape,0.987984554465204
+TWN,country,TWN,2011,Observed shape,0.984007298463284
+TWN,country,TWN,2012,Observed shape,0.999064100220675
+TWN,country,TWN,2013,Observed shape,1
+USA,country,USA,1980,Observed shape,0
+USA,country,USA,1984,Observed shape,0.0806148223786748
+USA,country,USA,1987,Observed shape,0.214972859676466
+USA,country,USA,1990,Observed shape,0.352689847906702
+USA,country,USA,2005,Observed shape,0.899473316493793
+USA,country,USA,2009,Observed shape,0.858094399957005
+USA,country,USA,2015,Observed shape,1
+CAN,country,CAN,2013,Predicted shape,1
+CAN,country,CAN,2015,Predicted shape,0.954929465857141
+CAN,country,CAN,2017,Predicted shape,0
+CAN,country,CAN,2019,Predicted shape,0.500568993397122
+ECU,country,ECU,2019,Predicted shape,0.5
+JOR,country,JOR,2015,Predicted shape,0.5
+JPN,country,JPN,1994,Predicted shape,0.2060195575827
+JPN,country,JPN,1999,Predicted shape,0
+JPN,country,JPN,2004,Predicted shape,1
+JPN,country,JPN,2009,Predicted shape,0.791185752253055
+JPN,country,JPN,2014,Predicted shape,0.711796849351832
+TWN,country,TWN,1980,Predicted shape,0
+TWN,country,TWN,1981,Predicted shape,0.129899677169415
+TWN,country,TWN,1982,Predicted shape,0.155733468995356
+TWN,country,TWN,1983,Predicted shape,0.261338509475479
+TWN,country,TWN,1984,Predicted shape,0.449474666201349
+TWN,country,TWN,1985,Predicted shape,0.438104844340033
+TWN,country,TWN,1986,Predicted shape,0.512005366331696
+TWN,country,TWN,1987,Predicted shape,0.246279370158094
+TWN,country,TWN,1988,Predicted shape,0.294224280900438
+TWN,country,TWN,1989,Predicted shape,0.370706204547248
+TWN,country,TWN,1990,Predicted shape,0.385949342565967
+TWN,country,TWN,1991,Predicted shape,0.390013294317769
+TWN,country,TWN,1992,Predicted shape,0.585013455944026
+TWN,country,TWN,1993,Predicted shape,0.556512171758471
+TWN,country,TWN,1994,Predicted shape,0.585934641330794
+TWN,country,TWN,1995,Predicted shape,0.942089144226241
+TWN,country,TWN,1996,Predicted shape,0.911072426788181
+TWN,country,TWN,1997,Predicted shape,0.922805279635105
+TWN,country,TWN,1998,Predicted shape,0.845854778482511
+TWN,country,TWN,1999,Predicted shape,0.854490028163618
+TWN,country,TWN,2000,Predicted shape,0.797089118324678
+TWN,country,TWN,2001,Predicted shape,0.812394805474185
+TWN,country,TWN,2002,Predicted shape,0.748302217342464
+TWN,country,TWN,2003,Predicted shape,0.92162084535355
+TWN,country,TWN,2004,Predicted shape,1
+TWN,country,TWN,2005,Predicted shape,0.943333598012645
+TWN,country,TWN,2006,Predicted shape,0.807121823257121
+TWN,country,TWN,2007,Predicted shape,0.749293630033407
+TWN,country,TWN,2008,Predicted shape,0.844503246041661
+TWN,country,TWN,2009,Predicted shape,0.680254504332922
+TWN,country,TWN,2010,Predicted shape,0.639936175967589
+TWN,country,TWN,2011,Predicted shape,0.754492737442249
+TWN,country,TWN,2012,Predicted shape,0.665282964460585
+TWN,country,TWN,2013,Predicted shape,0.608502610583278
+USA,country,USA,1980,Predicted shape,0
+USA,country,USA,1984,Predicted shape,0.185273306574411
+USA,country,USA,1987,Predicted shape,0.246512778146834
+USA,country,USA,1990,Predicted shape,0.593414814995528
+USA,country,USA,2005,Predicted shape,0.777032752612851
+USA,country,USA,2009,Predicted shape,1
+USA,country,USA,2015,Predicted shape,0.992431775385135
+CAN,province,Alberta,2013,Observed shape,0.125
+CAN,province,Alberta,2015,Observed shape,0
+CAN,province,Alberta,2017,Observed shape,0.75
+CAN,province,Alberta,2019,Observed shape,1
+CAN,province,British Columbia,2013,Observed shape,0
+CAN,province,British Columbia,2015,Observed shape,0.333333333333333
+CAN,province,British Columbia,2017,Observed shape,0.75
+CAN,province,British Columbia,2019,Observed shape,1
+CAN,province,Manitoba,2013,Observed shape,0
+CAN,province,Manitoba,2015,Observed shape,0.2
+CAN,province,Manitoba,2017,Observed shape,0.399999999999999
+CAN,province,Manitoba,2019,Observed shape,1
+CAN,province,New Brunswick,2013,Observed shape,0
+CAN,province,New Brunswick,2015,Observed shape,0
+CAN,province,New Brunswick,2017,Observed shape,0.352941176470588
+CAN,province,New Brunswick,2019,Observed shape,1
+CAN,province,Newfoundland and Labrador,2013,Observed shape,0
+CAN,province,Newfoundland and Labrador,2015,Observed shape,0
+CAN,province,Newfoundland and Labrador,2017,Observed shape,1
+CAN,province,Newfoundland and Labrador,2019,Observed shape,1
+CAN,province,Nova Scotia,2013,Observed shape,0
+CAN,province,Nova Scotia,2015,Observed shape,0.5
+CAN,province,Nova Scotia,2017,Observed shape,0.75
+CAN,province,Nova Scotia,2019,Observed shape,1
+CAN,province,Ontario,2013,Observed shape,0
+CAN,province,Ontario,2015,Observed shape,1
+CAN,province,Ontario,2017,Observed shape,1
+CAN,province,Ontario,2019,Observed shape,0.8
+CAN,province,Prince Edward Island,2013,Observed shape,0
+CAN,province,Prince Edward Island,2015,Observed shape,0.642857142857143
+CAN,province,Prince Edward Island,2017,Observed shape,0.142857142857143
+CAN,province,Prince Edward Island,2019,Observed shape,1
+CAN,province,Quebec,2013,Observed shape,0.166666666666667
+CAN,province,Quebec,2015,Observed shape,0
+CAN,province,Quebec,2017,Observed shape,0.500000000000001
+CAN,province,Quebec,2019,Observed shape,1
+CAN,province,Saskatchewan,2013,Observed shape,0.333333333333334
+CAN,province,Saskatchewan,2015,Observed shape,0
+CAN,province,Saskatchewan,2017,Observed shape,1
+CAN,province,Saskatchewan,2019,Observed shape,0.75
+ECU,province_or_special_code,Azuay,2019,Observed shape,0.5
+ECU,province_or_special_code,Canar,2019,Observed shape,0.5
+ECU,province_or_special_code,Carchi,2019,Observed shape,0.5
+ECU,province_or_special_code,Chimborazo,2019,Observed shape,0.5
+ECU,province_or_special_code,Cotopaxi,2019,Observed shape,0.5
+ECU,province_or_special_code,Galapagos,2019,Observed shape,0.5
+ECU,province_or_special_code,Imbabura,2019,Observed shape,0.5
+ECU,province_or_special_code,Loja,2019,Observed shape,0.5
+ECU,province_or_special_code,Pastaza,2019,Observed shape,0.5
+ECU,province_or_special_code,Pichincha,2019,Observed shape,0.5
+ECU,province_or_special_code,Santo Domingo de los Tsachilas,2019,Observed shape,0.5
+ECU,province_or_special_code,Tungurahua,2019,Observed shape,0.5
+JOR,governorate,Ajlun,2015,Observed shape,0.5
+JOR,governorate,Aqaba,2015,Observed shape,0.5
+JPN,prefecture,三重県,1994,Observed shape,0
+JPN,prefecture,三重県,1999,Observed shape,0.468749999999999
+JPN,prefecture,三重県,2004,Observed shape,0.796875
+JPN,prefecture,三重県,2009,Observed shape,0.75
+JPN,prefecture,三重県,2014,Observed shape,1
+JPN,prefecture,京都府,1994,Observed shape,0
+JPN,prefecture,京都府,1999,Observed shape,0.625
+JPN,prefecture,京都府,2004,Observed shape,0.15625
+JPN,prefecture,京都府,2009,Observed shape,0.9375
+JPN,prefecture,京都府,2014,Observed shape,1
+JPN,prefecture,兵庫県,1994,Observed shape,0
+JPN,prefecture,兵庫県,1999,Observed shape,0.489795918367346
+JPN,prefecture,兵庫県,2004,Observed shape,0.591836734693877
+JPN,prefecture,兵庫県,2009,Observed shape,1
+JPN,prefecture,兵庫県,2014,Observed shape,1
+JPN,prefecture,和歌山県,1994,Observed shape,0
+JPN,prefecture,和歌山県,1999,Observed shape,0.521739130434782
+JPN,prefecture,和歌山県,2004,Observed shape,0.391304347826086
+JPN,prefecture,和歌山県,2009,Observed shape,0.565217391304347
+JPN,prefecture,和歌山県,2014,Observed shape,1
+JPN,prefecture,埼玉県,1994,Observed shape,0
+JPN,prefecture,埼玉県,1999,Observed shape,0.84375
+JPN,prefecture,埼玉県,2004,Observed shape,1
+JPN,prefecture,埼玉県,2009,Observed shape,0.9375
+JPN,prefecture,埼玉県,2014,Observed shape,1
+JPN,prefecture,大阪府,1994,Observed shape,1
+JPN,prefecture,大阪府,1999,Observed shape,0
+JPN,prefecture,大阪府,2004,Observed shape,0.8
+JPN,prefecture,大阪府,2009,Observed shape,0.2
+JPN,prefecture,大阪府,2014,Observed shape,0.8
+JPN,prefecture,奈良県,1994,Observed shape,0
+JPN,prefecture,奈良県,1999,Observed shape,0.0952380952380955
+JPN,prefecture,奈良県,2004,Observed shape,0.69047619047619
+JPN,prefecture,奈良県,2009,Observed shape,0.452380952380951
+JPN,prefecture,奈良県,2014,Observed shape,1
+JPN,prefecture,徳島県,1994,Observed shape,0
+JPN,prefecture,徳島県,1999,Observed shape,0.519999999999999
+JPN,prefecture,徳島県,2004,Observed shape,0.619999999999999
+JPN,prefecture,徳島県,2009,Observed shape,0.699999999999999
+JPN,prefecture,徳島県,2014,Observed shape,1
+JPN,prefecture,愛知県,1994,Observed shape,0
+JPN,prefecture,愛知県,1999,Observed shape,0.499999999999999
+JPN,prefecture,愛知県,2004,Observed shape,0.904761904761905
+JPN,prefecture,愛知県,2009,Observed shape,0.785714285714285
+JPN,prefecture,愛知県,2014,Observed shape,1
+JPN,prefecture,福岡県,1994,Observed shape,0
+JPN,prefecture,福岡県,1999,Observed shape,0.596491228070177
+JPN,prefecture,福岡県,2004,Observed shape,0.719298245614035
+JPN,prefecture,福岡県,2009,Observed shape,1
+JPN,prefecture,福岡県,2014,Observed shape,0.912280701754386
+JPN,prefecture,香川県,1994,Observed shape,0
+JPN,prefecture,香川県,1999,Observed shape,0.421686746987952
+JPN,prefecture,香川県,2004,Observed shape,0.771084337349397
+JPN,prefecture,香川県,2009,Observed shape,0.746987951807229
+JPN,prefecture,香川県,2014,Observed shape,1
+JPN,region,近畿地方,1994,Observed shape,0
+JPN,region,近畿地方,1999,Observed shape,0.458333333333333
+JPN,region,近畿地方,2004,Observed shape,0.5
+JPN,region,近畿地方,2009,Observed shape,0.875
+JPN,region,近畿地方,2014,Observed shape,1
+TWN,county_city,Chiayi City,1994,Observed shape,0
+TWN,county_city,Chiayi City,1995,Observed shape,0.256626317901619
+TWN,county_city,Chiayi City,1996,Observed shape,0.356438375287316
+TWN,county_city,Chiayi City,1997,Observed shape,0.60368587306623
+TWN,county_city,Chiayi City,1998,Observed shape,0.468777977666578
+TWN,county_city,Chiayi City,1999,Observed shape,0.553223113246557
+TWN,county_city,Chiayi City,2000,Observed shape,0.51631002250972
+TWN,county_city,Chiayi City,2001,Observed shape,0.626977649300501
+TWN,county_city,Chiayi City,2002,Observed shape,0.670570044846261
+TWN,county_city,Chiayi City,2003,Observed shape,0.816376530464158
+TWN,county_city,Chiayi City,2004,Observed shape,0.651883592684362
+TWN,county_city,Chiayi City,2005,Observed shape,0.818015998690085
+TWN,county_city,Chiayi City,2006,Observed shape,0.769756661993287
+TWN,county_city,Chiayi City,2007,Observed shape,0.812073043759573
+TWN,county_city,Chiayi City,2008,Observed shape,0.860884993661375
+TWN,county_city,Chiayi City,2009,Observed shape,0.934717638314726
+TWN,county_city,Chiayi City,2010,Observed shape,0.896372769917278
+TWN,county_city,Chiayi City,2011,Observed shape,0.916939659469321
+TWN,county_city,Chiayi City,2012,Observed shape,0.864787414584928
+TWN,county_city,Chiayi City,2013,Observed shape,1
+TWN,county_city,Chiayi County,1994,Observed shape,0.0117797072241436
+TWN,county_city,Chiayi County,1995,Observed shape,0.0390711819364217
+TWN,county_city,Chiayi County,1996,Observed shape,0
+TWN,county_city,Chiayi County,1997,Observed shape,0.285644590307948
+TWN,county_city,Chiayi County,1998,Observed shape,0.217563739095123
+TWN,county_city,Chiayi County,1999,Observed shape,0.352171558083457
+TWN,county_city,Chiayi County,2000,Observed shape,0.351988798403081
+TWN,county_city,Chiayi County,2001,Observed shape,0.543982401373111
+TWN,county_city,Chiayi County,2002,Observed shape,0.641262944871899
+TWN,county_city,Chiayi County,2003,Observed shape,0.661381731793082
+TWN,county_city,Chiayi County,2004,Observed shape,0.615760331420131
+TWN,county_city,Chiayi County,2005,Observed shape,0.588773278216461
+TWN,county_city,Chiayi County,2006,Observed shape,0.751156062909457
+TWN,county_city,Chiayi County,2007,Observed shape,0.71825361293193
+TWN,county_city,Chiayi County,2008,Observed shape,0.756573278007689
+TWN,county_city,Chiayi County,2009,Observed shape,0.744961349575113
+TWN,county_city,Chiayi County,2010,Observed shape,0.85817382572898
+TWN,county_city,Chiayi County,2011,Observed shape,0.86296599270802
+TWN,county_city,Chiayi County,2012,Observed shape,0.906304016322527
+TWN,county_city,Chiayi County,2013,Observed shape,1
+TWN,county_city,Hsinchu City,1994,Observed shape,0
+TWN,county_city,Hsinchu City,1995,Observed shape,0.113454239751691
+TWN,county_city,Hsinchu City,1996,Observed shape,0.0952049394382527
+TWN,county_city,Hsinchu City,1997,Observed shape,0.331622408190688
+TWN,county_city,Hsinchu City,1998,Observed shape,0.370070689587089
+TWN,county_city,Hsinchu City,1999,Observed shape,0.509956230935862
+TWN,county_city,Hsinchu City,2000,Observed shape,0.580566008291515
+TWN,county_city,Hsinchu City,2001,Observed shape,0.583770229909021
+TWN,county_city,Hsinchu City,2002,Observed shape,0.800937751128403
+TWN,county_city,Hsinchu City,2003,Observed shape,0.817742385637053
+TWN,county_city,Hsinchu City,2004,Observed shape,0.791538773313132
+TWN,county_city,Hsinchu City,2005,Observed shape,0.863938522924215
+TWN,county_city,Hsinchu City,2006,Observed shape,0.934169036518354
+TWN,county_city,Hsinchu City,2007,Observed shape,0.883864394869899
+TWN,county_city,Hsinchu City,2008,Observed shape,0.985263229375925
+TWN,county_city,Hsinchu City,2009,Observed shape,0.903203968172765
+TWN,county_city,Hsinchu City,2010,Observed shape,0.964821205747825
+TWN,county_city,Hsinchu City,2011,Observed shape,1
+TWN,county_city,Hsinchu City,2012,Observed shape,0.919330402174792
+TWN,county_city,Hsinchu City,2013,Observed shape,0.980517307987539
+TWN,county_city,Hsinchu County,1994,Observed shape,0
+TWN,county_city,Hsinchu County,1995,Observed shape,0.0637591641228543
+TWN,county_city,Hsinchu County,1996,Observed shape,0.32509731135383
+TWN,county_city,Hsinchu County,1997,Observed shape,0.253265165322796
+TWN,county_city,Hsinchu County,1998,Observed shape,0.473933624679308
+TWN,county_city,Hsinchu County,1999,Observed shape,0.509016486029995
+TWN,county_city,Hsinchu County,2000,Observed shape,0.515986472061065
+TWN,county_city,Hsinchu County,2001,Observed shape,0.606901942865527
+TWN,county_city,Hsinchu County,2002,Observed shape,0.679593501737776
+TWN,county_city,Hsinchu County,2003,Observed shape,0.744744093464186
+TWN,county_city,Hsinchu County,2004,Observed shape,0.822308539714996
+TWN,county_city,Hsinchu County,2005,Observed shape,0.879359534851335
+TWN,county_city,Hsinchu County,2006,Observed shape,0.865160926292219
+TWN,county_city,Hsinchu County,2007,Observed shape,0.802232075012683
+TWN,county_city,Hsinchu County,2008,Observed shape,0.946507738701601
+TWN,county_city,Hsinchu County,2009,Observed shape,0.975042098422987
+TWN,county_city,Hsinchu County,2010,Observed shape,0.942370187949326
+TWN,county_city,Hsinchu County,2011,Observed shape,1
+TWN,county_city,Hsinchu County,2012,Observed shape,0.996416578336121
+TWN,county_city,Hsinchu County,2013,Observed shape,0.987770629828698
+TWN,county_city,Miaoli County,1994,Observed shape,0
+TWN,county_city,Miaoli County,1995,Observed shape,0.109876327490553
+TWN,county_city,Miaoli County,1996,Observed shape,0.296781161002851
+TWN,county_city,Miaoli County,1997,Observed shape,0.336201642878648
+TWN,county_city,Miaoli County,1998,Observed shape,0.515331525751992
+TWN,county_city,Miaoli County,1999,Observed shape,0.600659028646833
+TWN,county_city,Miaoli County,2000,Observed shape,0.498213699760326
+TWN,county_city,Miaoli County,2001,Observed shape,0.691035678650075
+TWN,county_city,Miaoli County,2002,Observed shape,0.661186749003487
+TWN,county_city,Miaoli County,2003,Observed shape,0.816895496078423
+TWN,county_city,Miaoli County,2004,Observed shape,0.726473055336447
+TWN,county_city,Miaoli County,2005,Observed shape,0.7962442123294
+TWN,county_city,Miaoli County,2006,Observed shape,0.842696134909321
+TWN,county_city,Miaoli County,2007,Observed shape,0.854242289125036
+TWN,county_city,Miaoli County,2008,Observed shape,0.891903363501537
+TWN,county_city,Miaoli County,2009,Observed shape,1
+TWN,county_city,Miaoli County,2010,Observed shape,0.943753635360618
+TWN,county_city,Miaoli County,2011,Observed shape,0.875187519309596
+TWN,county_city,Miaoli County,2012,Observed shape,0.960465584906409
+TWN,county_city,Miaoli County,2013,Observed shape,0.934232604713879
+TWN,county_city,Pingtung County,1994,Observed shape,0
+TWN,county_city,Pingtung County,1995,Observed shape,0.196063113726216
+TWN,county_city,Pingtung County,1996,Observed shape,0.41814535219925
+TWN,county_city,Pingtung County,1997,Observed shape,0.44171565204708
+TWN,county_city,Pingtung County,1998,Observed shape,0.60724578969543
+TWN,county_city,Pingtung County,1999,Observed shape,0.62185215095624
+TWN,county_city,Pingtung County,2000,Observed shape,0.837918878408696
+TWN,county_city,Pingtung County,2001,Observed shape,0.733789790400892
+TWN,county_city,Pingtung County,2002,Observed shape,0.732801470400781
+TWN,county_city,Pingtung County,2003,Observed shape,0.794146039539934
+TWN,county_city,Pingtung County,2004,Observed shape,0.858414260466539
+TWN,county_city,Pingtung County,2005,Observed shape,0.805155549050969
+TWN,county_city,Pingtung County,2006,Observed shape,0.875985557047094
+TWN,county_city,Pingtung County,2007,Observed shape,0.937408591897467
+TWN,county_city,Pingtung County,2008,Observed shape,0.796597381800409
+TWN,county_city,Pingtung County,2009,Observed shape,0.967095091565769
+TWN,county_city,Pingtung County,2010,Observed shape,0.852696235408828
+TWN,county_city,Pingtung County,2011,Observed shape,0.915637256302639
+TWN,county_city,Pingtung County,2012,Observed shape,1
+TWN,county_city,Pingtung County,2013,Observed shape,0.916587395785344
+TWN,county_city,Taipei City,1994,Observed shape,0.251622512576462
+TWN,county_city,Taipei City,1995,Observed shape,0
+TWN,county_city,Taipei City,1996,Observed shape,0.246652239440184
+TWN,county_city,Taipei City,1997,Observed shape,0.277906803007466
+TWN,county_city,Taipei City,1998,Observed shape,0.340632793242053
+TWN,county_city,Taipei City,1999,Observed shape,0.547302691369356
+TWN,county_city,Taipei City,2000,Observed shape,0.677744186092995
+TWN,county_city,Taipei City,2001,Observed shape,0.644647575572484
+TWN,county_city,Taipei City,2002,Observed shape,0.599583806718648
+TWN,county_city,Taipei City,2003,Observed shape,0.753037752839786
+TWN,county_city,Taipei City,2004,Observed shape,0.817300754010693
+TWN,county_city,Taipei City,2005,Observed shape,0.893659737187856
+TWN,county_city,Taipei City,2006,Observed shape,0.849481868777921
+TWN,county_city,Taipei City,2007,Observed shape,0.915170924008592
+TWN,county_city,Taipei City,2008,Observed shape,0.852158259701518
+TWN,county_city,Taipei City,2009,Observed shape,0.812690326246502
+TWN,county_city,Taipei City,2010,Observed shape,0.929685490671304
+TWN,county_city,Taipei City,2011,Observed shape,0.923492677596325
+TWN,county_city,Taipei City,2012,Observed shape,1
+TWN,county_city,Taipei City,2013,Observed shape,0.930660138538645
+TWN,county_city,Taitung County,1994,Observed shape,0
+TWN,county_city,Taitung County,1995,Observed shape,0.226292868530602
+TWN,county_city,Taitung County,1996,Observed shape,0.301121431912608
+TWN,county_city,Taitung County,1997,Observed shape,0.305141930723183
+TWN,county_city,Taitung County,1998,Observed shape,0.478484604604096
+TWN,county_city,Taitung County,1999,Observed shape,0.287887288436087
+TWN,county_city,Taitung County,2000,Observed shape,0.498184724681642
+TWN,county_city,Taitung County,2001,Observed shape,0.628993476968871
+TWN,county_city,Taitung County,2002,Observed shape,0.758993063862948
+TWN,county_city,Taitung County,2003,Observed shape,0.601321298509439
+TWN,county_city,Taitung County,2004,Observed shape,0.644635648695903
+TWN,county_city,Taitung County,2005,Observed shape,0.778699693026686
+TWN,county_city,Taitung County,2006,Observed shape,0.724822486399269
+TWN,county_city,Taitung County,2007,Observed shape,1
+TWN,county_city,Taitung County,2008,Observed shape,0.694397206877931
+TWN,county_city,Taitung County,2009,Observed shape,0.793713959222607
+TWN,county_city,Taitung County,2010,Observed shape,0.794564606977814
+TWN,county_city,Taitung County,2011,Observed shape,0.863308281848164
+TWN,county_city,Taitung County,2012,Observed shape,0.857802194488553
+TWN,county_city,Taitung County,2013,Observed shape,0.871819582444768
+TWN,county_city,Taoyuan County,1994,Observed shape,0
+TWN,county_city,Taoyuan County,1995,Observed shape,0.180602140747927
+TWN,county_city,Taoyuan County,1996,Observed shape,0.236103541175332
+TWN,county_city,Taoyuan County,1997,Observed shape,0.362528776231752
+TWN,county_city,Taoyuan County,1998,Observed shape,0.420633816676636
+TWN,county_city,Taoyuan County,1999,Observed shape,0.602480881744294
+TWN,county_city,Taoyuan County,2000,Observed shape,0.659912782539026
+TWN,county_city,Taoyuan County,2001,Observed shape,0.690008306902552
+TWN,county_city,Taoyuan County,2002,Observed shape,0.79337026620245
+TWN,county_city,Taoyuan County,2003,Observed shape,0.851664631421001
+TWN,county_city,Taoyuan County,2004,Observed shape,0.945893650186463
+TWN,county_city,Taoyuan County,2005,Observed shape,0.871572845753176
+TWN,county_city,Taoyuan County,2006,Observed shape,0.887590188867917
+TWN,county_city,Taoyuan County,2007,Observed shape,0.946453611311231
+TWN,county_city,Taoyuan County,2008,Observed shape,0.925177545448413
+TWN,county_city,Taoyuan County,2009,Observed shape,0.871163623775176
+TWN,county_city,Taoyuan County,2010,Observed shape,0.969692017870727
+TWN,county_city,Taoyuan County,2011,Observed shape,0.915826298119178
+TWN,county_city,Taoyuan County,2012,Observed shape,1
+TWN,county_city,Taoyuan County,2013,Observed shape,0.924312258287649
+TWN,county_city,Yunlin County,1994,Observed shape,0
+TWN,county_city,Yunlin County,1995,Observed shape,0.127706455384567
+TWN,county_city,Yunlin County,1996,Observed shape,0.304875462506252
+TWN,county_city,Yunlin County,1997,Observed shape,0.482447103561893
+TWN,county_city,Yunlin County,1998,Observed shape,0.464720359932767
+TWN,county_city,Yunlin County,1999,Observed shape,0.66514355207249
+TWN,county_city,Yunlin County,2000,Observed shape,0.538313490910935
+TWN,county_city,Yunlin County,2001,Observed shape,0.670030295842683
+TWN,county_city,Yunlin County,2002,Observed shape,0.740932560009865
+TWN,county_city,Yunlin County,2003,Observed shape,0.815558158652448
+TWN,county_city,Yunlin County,2004,Observed shape,0.748015551453506
+TWN,county_city,Yunlin County,2005,Observed shape,0.806228082099949
+TWN,county_city,Yunlin County,2006,Observed shape,0.856430809886742
+TWN,county_city,Yunlin County,2007,Observed shape,0.839529940682891
+TWN,county_city,Yunlin County,2008,Observed shape,0.873618516817162
+TWN,county_city,Yunlin County,2009,Observed shape,0.81806903845084
+TWN,county_city,Yunlin County,2010,Observed shape,0.92202955611332
+TWN,county_city,Yunlin County,2011,Observed shape,1
+TWN,county_city,Yunlin County,2012,Observed shape,0.922425291269996
+TWN,county_city,Yunlin County,2013,Observed shape,0.996984020047987
+CAN,province,Alberta,2013,Predicted shape,1
+CAN,province,Alberta,2015,Predicted shape,0
+CAN,province,Alberta,2017,Predicted shape,0.264340756248388
+CAN,province,Alberta,2019,Predicted shape,0.228769869435947
+CAN,province,British Columbia,2013,Predicted shape,0.79184021085779
+CAN,province,British Columbia,2015,Predicted shape,1
+CAN,province,British Columbia,2017,Predicted shape,0
+CAN,province,British Columbia,2019,Predicted shape,0.258826529055865
+CAN,province,Manitoba,2013,Predicted shape,0.290409697928133
+CAN,province,Manitoba,2015,Predicted shape,0.615734279874219
+CAN,province,Manitoba,2017,Predicted shape,1
+CAN,province,Manitoba,2019,Predicted shape,0
+CAN,province,New Brunswick,2013,Predicted shape,0.645499913511871
+CAN,province,New Brunswick,2015,Predicted shape,1
+CAN,province,New Brunswick,2017,Predicted shape,0.949225234781607
+CAN,province,New Brunswick,2019,Predicted shape,0
+CAN,province,Newfoundland and Labrador,2013,Predicted shape,0
+CAN,province,Newfoundland and Labrador,2015,Predicted shape,1
+CAN,province,Newfoundland and Labrador,2017,Predicted shape,0.458411398408203
+CAN,province,Newfoundland and Labrador,2019,Predicted shape,0.525583600720675
+CAN,province,Nova Scotia,2013,Predicted shape,0.44864746720187
+CAN,province,Nova Scotia,2015,Predicted shape,1
+CAN,province,Nova Scotia,2017,Predicted shape,0
+CAN,province,Nova Scotia,2019,Predicted shape,0.0524814779519689
+CAN,province,Ontario,2013,Predicted shape,1
+CAN,province,Ontario,2015,Predicted shape,0.737333409333314
+CAN,province,Ontario,2017,Predicted shape,0
+CAN,province,Ontario,2019,Predicted shape,0.340502364199263
+CAN,province,Prince Edward Island,2013,Predicted shape,0
+CAN,province,Prince Edward Island,2015,Predicted shape,0.0439044061607598
+CAN,province,Prince Edward Island,2017,Predicted shape,1
+CAN,province,Prince Edward Island,2019,Predicted shape,0.978994165257521
+CAN,province,Quebec,2013,Predicted shape,0.828279952469402
+CAN,province,Quebec,2015,Predicted shape,1
+CAN,province,Quebec,2017,Predicted shape,0
+CAN,province,Quebec,2019,Predicted shape,0.734337510993063
+CAN,province,Saskatchewan,2013,Predicted shape,0.623749742682303
+CAN,province,Saskatchewan,2015,Predicted shape,0.746080223963804
+CAN,province,Saskatchewan,2017,Predicted shape,0
+CAN,province,Saskatchewan,2019,Predicted shape,1
+ECU,province_or_special_code,Azuay,2019,Predicted shape,0.5
+ECU,province_or_special_code,Canar,2019,Predicted shape,0.5
+ECU,province_or_special_code,Carchi,2019,Predicted shape,0.5
+ECU,province_or_special_code,Chimborazo,2019,Predicted shape,0.5
+ECU,province_or_special_code,Cotopaxi,2019,Predicted shape,0.5
+ECU,province_or_special_code,Galapagos,2019,Predicted shape,0.5
+ECU,province_or_special_code,Imbabura,2019,Predicted shape,0.5
+ECU,province_or_special_code,Loja,2019,Predicted shape,0.5
+ECU,province_or_special_code,Pastaza,2019,Predicted shape,0.5
+ECU,province_or_special_code,Pichincha,2019,Predicted shape,0.5
+ECU,province_or_special_code,Santo Domingo de los Tsachilas,2019,Predicted shape,0.5
+ECU,province_or_special_code,Tungurahua,2019,Predicted shape,0.5
+JOR,governorate,Ajlun,2015,Predicted shape,0.5
+JOR,governorate,Aqaba,2015,Predicted shape,0.5
+JPN,prefecture,三重県,1994,Predicted shape,0.325883153353731
+JPN,prefecture,三重県,1999,Predicted shape,0
+JPN,prefecture,三重県,2004,Predicted shape,1
+JPN,prefecture,三重県,2009,Predicted shape,0.624115032281261
+JPN,prefecture,三重県,2014,Predicted shape,0.694186253206575
+JPN,prefecture,京都府,1994,Predicted shape,0.058514925456201
+JPN,prefecture,京都府,1999,Predicted shape,0
+JPN,prefecture,京都府,2004,Predicted shape,1
+JPN,prefecture,京都府,2009,Predicted shape,0.925992724251354
+JPN,prefecture,京都府,2014,Predicted shape,0.738778795287083
+JPN,prefecture,兵庫県,1994,Predicted shape,0.114088182176726
+JPN,prefecture,兵庫県,1999,Predicted shape,0
+JPN,prefecture,兵庫県,2004,Predicted shape,1
+JPN,prefecture,兵庫県,2009,Predicted shape,0.453215485314892
+JPN,prefecture,兵庫県,2014,Predicted shape,0.371259951298049
+JPN,prefecture,和歌山県,1994,Predicted shape,0.193650072950047
+JPN,prefecture,和歌山県,1999,Predicted shape,0
+JPN,prefecture,和歌山県,2004,Predicted shape,1
+JPN,prefecture,和歌山県,2009,Predicted shape,0.613580972992714
+JPN,prefecture,和歌山県,2014,Predicted shape,0.407755059999007
+JPN,prefecture,埼玉県,1994,Predicted shape,0.106749837169059
+JPN,prefecture,埼玉県,1999,Predicted shape,0
+JPN,prefecture,埼玉県,2004,Predicted shape,0.80594772265177
+JPN,prefecture,埼玉県,2009,Predicted shape,1
+JPN,prefecture,埼玉県,2014,Predicted shape,0.926492074868122
+JPN,prefecture,大阪府,1994,Predicted shape,0.0211880405395439
+JPN,prefecture,大阪府,1999,Predicted shape,0.189691552453745
+JPN,prefecture,大阪府,2004,Predicted shape,1
+JPN,prefecture,大阪府,2009,Predicted shape,0
+JPN,prefecture,大阪府,2014,Predicted shape,0.259498168071234
+JPN,prefecture,奈良県,1994,Predicted shape,0
+JPN,prefecture,奈良県,1999,Predicted shape,0.0408325819845334
+JPN,prefecture,奈良県,2004,Predicted shape,1
+JPN,prefecture,奈良県,2009,Predicted shape,0.938407382446889
+JPN,prefecture,奈良県,2014,Predicted shape,0.847390058273973
+JPN,prefecture,徳島県,1994,Predicted shape,0.298858781525404
+JPN,prefecture,徳島県,1999,Predicted shape,0
+JPN,prefecture,徳島県,2004,Predicted shape,1
+JPN,prefecture,徳島県,2009,Predicted shape,0.752588009755358
+JPN,prefecture,徳島県,2014,Predicted shape,0.712110055790849
+JPN,prefecture,愛知県,1994,Predicted shape,0
+JPN,prefecture,愛知県,1999,Predicted shape,0.207087783818973
+JPN,prefecture,愛知県,2004,Predicted shape,1
+JPN,prefecture,愛知県,2009,Predicted shape,0.329192320711222
+JPN,prefecture,愛知県,2014,Predicted shape,0.603842034087747
+JPN,prefecture,福岡県,1994,Predicted shape,0.0845600929654416
+JPN,prefecture,福岡県,1999,Predicted shape,0
+JPN,prefecture,福岡県,2004,Predicted shape,1
+JPN,prefecture,福岡県,2009,Predicted shape,0.576051729143226
+JPN,prefecture,福岡県,2014,Predicted shape,0.27365740087145
+JPN,prefecture,香川県,1994,Predicted shape,0.237459867684031
+JPN,prefecture,香川県,1999,Predicted shape,0
+JPN,prefecture,香川県,2004,Predicted shape,1
+JPN,prefecture,香川県,2009,Predicted shape,0.486104422382435
+JPN,prefecture,香川県,2014,Predicted shape,0.487831277112333
+JPN,region,近畿地方,1994,Predicted shape,0
+JPN,region,近畿地方,1999,Predicted shape,0.00271192712818247
+JPN,region,近畿地方,2004,Predicted shape,1
+JPN,region,近畿地方,2009,Predicted shape,0.500147937123336
+JPN,region,近畿地方,2014,Predicted shape,0.483178876915152
+TWN,county_city,Chiayi City,1994,Predicted shape,0
+TWN,county_city,Chiayi City,1995,Predicted shape,0.268991696110833
+TWN,county_city,Chiayi City,1996,Predicted shape,0.315809887804801
+TWN,county_city,Chiayi City,1997,Predicted shape,0.205064934975704
+TWN,county_city,Chiayi City,1998,Predicted shape,0.373379684711995
+TWN,county_city,Chiayi City,1999,Predicted shape,0.339540949125326
+TWN,county_city,Chiayi City,2000,Predicted shape,0.450285901954424
+TWN,county_city,Chiayi City,2001,Predicted shape,0.772357596962411
+TWN,county_city,Chiayi City,2002,Predicted shape,0.726213866616956
+TWN,county_city,Chiayi City,2003,Predicted shape,0.851680866746746
+TWN,county_city,Chiayi City,2004,Predicted shape,0.810151509435834
+TWN,county_city,Chiayi City,2005,Predicted shape,0.736321540883105
+TWN,county_city,Chiayi City,2006,Predicted shape,1
+TWN,county_city,Chiayi City,2007,Predicted shape,0.689298882340588
+TWN,county_city,Chiayi City,2008,Predicted shape,0.504723960958761
+TWN,county_city,Chiayi City,2009,Predicted shape,0.162652505479445
+TWN,county_city,Chiayi City,2010,Predicted shape,0.218024981893994
+TWN,county_city,Chiayi City,2011,Predicted shape,0.724847501641001
+TWN,county_city,Chiayi City,2012,Predicted shape,0.218024981893994
+TWN,county_city,Chiayi City,2013,Predicted shape,0.218024981893994
+TWN,county_city,Chiayi County,1994,Predicted shape,0
+TWN,county_city,Chiayi County,1995,Predicted shape,0.268991696110833
+TWN,county_city,Chiayi County,1996,Predicted shape,0.315809887804801
+TWN,county_city,Chiayi County,1997,Predicted shape,0.205064934975704
+TWN,county_city,Chiayi County,1998,Predicted shape,0.373379684711995
+TWN,county_city,Chiayi County,1999,Predicted shape,0.339540949125326
+TWN,county_city,Chiayi County,2000,Predicted shape,0.450285901954424
+TWN,county_city,Chiayi County,2001,Predicted shape,0.772357596962411
+TWN,county_city,Chiayi County,2002,Predicted shape,0.726213866616956
+TWN,county_city,Chiayi County,2003,Predicted shape,0.851680866746746
+TWN,county_city,Chiayi County,2004,Predicted shape,0.810151509435834
+TWN,county_city,Chiayi County,2005,Predicted shape,0.736321540883105
+TWN,county_city,Chiayi County,2006,Predicted shape,1
+TWN,county_city,Chiayi County,2007,Predicted shape,0.689298882340588
+TWN,county_city,Chiayi County,2008,Predicted shape,0.504723960958761
+TWN,county_city,Chiayi County,2009,Predicted shape,0.162652505479445
+TWN,county_city,Chiayi County,2010,Predicted shape,0.218024981893994
+TWN,county_city,Chiayi County,2011,Predicted shape,0.724847501641001
+TWN,county_city,Chiayi County,2012,Predicted shape,0.218024981893994
+TWN,county_city,Chiayi County,2013,Predicted shape,0.218024981893994
+TWN,county_city,Hsinchu City,1994,Predicted shape,0.47448235437095
+TWN,county_city,Hsinchu City,1995,Predicted shape,1
+TWN,county_city,Hsinchu City,1996,Predicted shape,0.792968765608858
+TWN,county_city,Hsinchu City,1997,Predicted shape,0.535279160839259
+TWN,county_city,Hsinchu City,1998,Predicted shape,0.42433193113334
+TWN,county_city,Hsinchu City,1999,Predicted shape,0.499343247941726
+TWN,county_city,Hsinchu City,2000,Predicted shape,0.409329667771661
+TWN,county_city,Hsinchu City,2001,Predicted shape,0.348539674588318
+TWN,county_city,Hsinchu City,2002,Predicted shape,0.43555280208605
+TWN,county_city,Hsinchu City,2003,Predicted shape,0.758571894574925
+TWN,county_city,Hsinchu City,2004,Predicted shape,0.72752734302287
+TWN,county_city,Hsinchu City,2005,Predicted shape,0.956947977026639
+TWN,county_city,Hsinchu City,2006,Predicted shape,0.742241928808333
+TWN,county_city,Hsinchu City,2007,Predicted shape,0.37168602377491
+TWN,county_city,Hsinchu City,2008,Predicted shape,0.3215356005373
+TWN,county_city,Hsinchu City,2009,Predicted shape,0.206002507760628
+TWN,county_city,Hsinchu City,2010,Predicted shape,0.478369621014425
+TWN,county_city,Hsinchu City,2011,Predicted shape,0.622391349286527
+TWN,county_city,Hsinchu City,2012,Predicted shape,0.478369621014425
+TWN,county_city,Hsinchu City,2013,Predicted shape,0
+TWN,county_city,Hsinchu County,1994,Predicted shape,0.47448235437095
+TWN,county_city,Hsinchu County,1995,Predicted shape,1
+TWN,county_city,Hsinchu County,1996,Predicted shape,0.792968765608858
+TWN,county_city,Hsinchu County,1997,Predicted shape,0.535279160839259
+TWN,county_city,Hsinchu County,1998,Predicted shape,0.42433193113334
+TWN,county_city,Hsinchu County,1999,Predicted shape,0.499343247941726
+TWN,county_city,Hsinchu County,2000,Predicted shape,0.409329667771661
+TWN,county_city,Hsinchu County,2001,Predicted shape,0.348539674588318
+TWN,county_city,Hsinchu County,2002,Predicted shape,0.43555280208605
+TWN,county_city,Hsinchu County,2003,Predicted shape,0.758571894574925
+TWN,county_city,Hsinchu County,2004,Predicted shape,0.72752734302287
+TWN,county_city,Hsinchu County,2005,Predicted shape,0.956947977026639
+TWN,county_city,Hsinchu County,2006,Predicted shape,0.742241928808333
+TWN,county_city,Hsinchu County,2007,Predicted shape,0.37168602377491
+TWN,county_city,Hsinchu County,2008,Predicted shape,0.3215356005373
+TWN,county_city,Hsinchu County,2009,Predicted shape,0.206002507760628
+TWN,county_city,Hsinchu County,2010,Predicted shape,0.478369621014425
+TWN,county_city,Hsinchu County,2011,Predicted shape,0.622391349286527
+TWN,county_city,Hsinchu County,2012,Predicted shape,0.478369621014425
+TWN,county_city,Hsinchu County,2013,Predicted shape,0
+TWN,county_city,Miaoli County,1994,Predicted shape,0
+TWN,county_city,Miaoli County,1995,Predicted shape,0.556434319162689
+TWN,county_city,Miaoli County,1996,Predicted shape,0.230254899577478
+TWN,county_city,Miaoli County,1997,Predicted shape,0.547790868527633
+TWN,county_city,Miaoli County,1998,Predicted shape,0.181695015304076
+TWN,county_city,Miaoli County,1999,Predicted shape,0.377452539253694
+TWN,county_city,Miaoli County,2000,Predicted shape,0.472149000960148
+TWN,county_city,Miaoli County,2001,Predicted shape,0.387502019536135
+TWN,county_city,Miaoli County,2002,Predicted shape,0.462125572469066
+TWN,county_city,Miaoli County,2003,Predicted shape,0.722275823648878
+TWN,county_city,Miaoli County,2004,Predicted shape,0.909167964482325
+TWN,county_city,Miaoli County,2005,Predicted shape,1
+TWN,county_city,Miaoli County,2006,Predicted shape,0.846020335363612
+TWN,county_city,Miaoli County,2007,Predicted shape,0.69500895891235
+TWN,county_city,Miaoli County,2008,Predicted shape,0.498311755455173
+TWN,county_city,Miaoli County,2009,Predicted shape,0.33401557071026
+TWN,county_city,Miaoli County,2010,Predicted shape,0.435866337465444
+TWN,county_city,Miaoli County,2011,Predicted shape,0.968965908556426
+TWN,county_city,Miaoli County,2012,Predicted shape,0.473918838390672
+TWN,county_city,Miaoli County,2013,Predicted shape,0.187407422072852
+TWN,county_city,Pingtung County,1994,Predicted shape,0
+TWN,county_city,Pingtung County,1995,Predicted shape,0.245546950607293
+TWN,county_city,Pingtung County,1996,Predicted shape,0.416077678108763
+TWN,county_city,Pingtung County,1997,Predicted shape,0.666659473209995
+TWN,county_city,Pingtung County,1998,Predicted shape,0.578725578974281
+TWN,county_city,Pingtung County,1999,Predicted shape,0.788455720904646
+TWN,county_city,Pingtung County,2000,Predicted shape,0.676905845196382
+TWN,county_city,Pingtung County,2001,Predicted shape,0.660206914422139
+TWN,county_city,Pingtung County,2002,Predicted shape,0.634258909766117
+TWN,county_city,Pingtung County,2003,Predicted shape,0.55543708645796
+TWN,county_city,Pingtung County,2004,Predicted shape,0.878501693473117
+TWN,county_city,Pingtung County,2005,Predicted shape,0.657937045038669
+TWN,county_city,Pingtung County,2006,Predicted shape,0.621750992848205
+TWN,county_city,Pingtung County,2007,Predicted shape,1
+TWN,county_city,Pingtung County,2008,Predicted shape,0.824648015219098
+TWN,county_city,Pingtung County,2009,Predicted shape,0.275262160150143
+TWN,county_city,Pingtung County,2010,Predicted shape,0.453288058887386
+TWN,county_city,Pingtung County,2011,Predicted shape,0.545632747306277
+TWN,county_city,Pingtung County,2012,Predicted shape,0.532949420654157
+TWN,county_city,Pingtung County,2013,Predicted shape,0.709480766035903
+TWN,county_city,Taipei City,1994,Predicted shape,0.195795558464789
+TWN,county_city,Taipei City,1995,Predicted shape,1
+TWN,county_city,Taipei City,1996,Predicted shape,0.882999344705518
+TWN,county_city,Taipei City,1997,Predicted shape,0.829651977940849
+TWN,county_city,Taipei City,1998,Predicted shape,0.525941706910279
+TWN,county_city,Taipei City,1999,Predicted shape,0.597386729833193
+TWN,county_city,Taipei City,2000,Predicted shape,0.493919227835053
+TWN,county_city,Taipei City,2001,Predicted shape,0.647963485479804
+TWN,county_city,Taipei City,2002,Predicted shape,0.364676204095729
+TWN,county_city,Taipei City,2003,Predicted shape,0.828959281045547
+TWN,county_city,Taipei City,2004,Predicted shape,0.820554237690885
+TWN,county_city,Taipei City,2005,Predicted shape,0.859780830295512
+TWN,county_city,Taipei City,2006,Predicted shape,0.319419241446652
+TWN,county_city,Taipei City,2007,Predicted shape,0
+TWN,county_city,Taipei City,2008,Predicted shape,0.478534058686621
+TWN,county_city,Taipei City,2009,Predicted shape,0.473033669565194
+TWN,county_city,Taipei City,2010,Predicted shape,0.385774903686147
+TWN,county_city,Taipei City,2011,Predicted shape,0.421295758802302
+TWN,county_city,Taipei City,2012,Predicted shape,0.398593740411377
+TWN,county_city,Taipei City,2013,Predicted shape,0.295933242640106
+TWN,county_city,Taitung County,1994,Predicted shape,0
+TWN,county_city,Taitung County,1995,Predicted shape,0.296146077899409
+TWN,county_city,Taitung County,1996,Predicted shape,0.277513197608691
+TWN,county_city,Taitung County,1997,Predicted shape,0.130883743399417
+TWN,county_city,Taitung County,1998,Predicted shape,0.056084881317106
+TWN,county_city,Taitung County,1999,Predicted shape,0.0562620308372577
+TWN,county_city,Taitung County,2000,Predicted shape,0.0705443661740664
+TWN,county_city,Taitung County,2001,Predicted shape,0.179785963418759
+TWN,county_city,Taitung County,2002,Predicted shape,0.191822739047036
+TWN,county_city,Taitung County,2003,Predicted shape,0.764264421070893
+TWN,county_city,Taitung County,2004,Predicted shape,0.795258130242541
+TWN,county_city,Taitung County,2005,Predicted shape,0.790733111950105
+TWN,county_city,Taitung County,2006,Predicted shape,0.670845910034731
+TWN,county_city,Taitung County,2007,Predicted shape,0.576407102833796
+TWN,county_city,Taitung County,2008,Predicted shape,0.702619611171838
+TWN,county_city,Taitung County,2009,Predicted shape,1
+TWN,county_city,Taitung County,2010,Predicted shape,0.918671475180627
+TWN,county_city,Taitung County,2011,Predicted shape,0.967075434726307
+TWN,county_city,Taitung County,2012,Predicted shape,0.715816598869861
+TWN,county_city,Taitung County,2013,Predicted shape,0.680925801053603
+TWN,county_city,Taoyuan County,1994,Predicted shape,0
+TWN,county_city,Taoyuan County,1995,Predicted shape,1
+TWN,county_city,Taoyuan County,1996,Predicted shape,0.815940544399979
+TWN,county_city,Taoyuan County,1997,Predicted shape,0.713458316059721
+TWN,county_city,Taoyuan County,1998,Predicted shape,0.52767410931918
+TWN,county_city,Taoyuan County,1999,Predicted shape,0.555437988591165
+TWN,county_city,Taoyuan County,2000,Predicted shape,0.411096270378779
+TWN,county_city,Taoyuan County,2001,Predicted shape,0.554534375646794
+TWN,county_city,Taoyuan County,2002,Predicted shape,0.292055967996578
+TWN,county_city,Taoyuan County,2003,Predicted shape,0.904011386897648
+TWN,county_city,Taoyuan County,2004,Predicted shape,0.926623585364043
+TWN,county_city,Taoyuan County,2005,Predicted shape,0.929604860181037
+TWN,county_city,Taoyuan County,2006,Predicted shape,0.531382411781459
+TWN,county_city,Taoyuan County,2007,Predicted shape,0.18766362372214
+TWN,county_city,Taoyuan County,2008,Predicted shape,0.484599850836124
+TWN,county_city,Taoyuan County,2009,Predicted shape,0.619159630664641
+TWN,county_city,Taoyuan County,2010,Predicted shape,0.41076274749331
+TWN,county_city,Taoyuan County,2011,Predicted shape,0.381084747482371
+TWN,county_city,Taoyuan County,2012,Predicted shape,0.354364912639459
+TWN,county_city,Taoyuan County,2013,Predicted shape,0.175953687807416
+TWN,county_city,Yunlin County,1994,Predicted shape,0.261916524265634
+TWN,county_city,Yunlin County,1995,Predicted shape,0.756105253229333
+TWN,county_city,Yunlin County,1996,Predicted shape,0.748775950875522
+TWN,county_city,Yunlin County,1997,Predicted shape,0.852948754629239
+TWN,county_city,Yunlin County,1998,Predicted shape,0.909474927631284
+TWN,county_city,Yunlin County,1999,Predicted shape,1
+TWN,county_city,Yunlin County,2000,Predicted shape,0.670092936284282
+TWN,county_city,Yunlin County,2001,Predicted shape,0.623193496601061
+TWN,county_city,Yunlin County,2002,Predicted shape,0.533583064846226
+TWN,county_city,Yunlin County,2003,Predicted shape,0.4808383004169
+TWN,county_city,Yunlin County,2004,Predicted shape,0.62223430928535
+TWN,county_city,Yunlin County,2005,Predicted shape,0.334453337095099
+TWN,county_city,Yunlin County,2006,Predicted shape,0.677377701518525
+TWN,county_city,Yunlin County,2007,Predicted shape,0.986139531265542
+TWN,county_city,Yunlin County,2008,Predicted shape,0.821697307372312
+TWN,county_city,Yunlin County,2009,Predicted shape,0
+TWN,county_city,Yunlin County,2010,Predicted shape,0.111207516166541
+TWN,county_city,Yunlin County,2011,Predicted shape,0.301096210568187
+TWN,county_city,Yunlin County,2012,Predicted shape,0.116335278013057
+TWN,county_city,Yunlin County,2013,Predicted shape,0.156966510668319

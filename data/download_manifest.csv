@@ -1,0 +1,14 @@
+description,path
+Summary metrics table,data/site_summary_metrics.csv
+Country-level shape mismatch table,data/shape_mismatch_by_country.csv
+Unit-level shape mismatch table,data/shape_mismatch_by_unit.csv
+Covariate vs prediction movement table,data/covariate_prediction_link_by_country_variable.csv
+Focus-country SHAP table,data/focus_country_shap_country_year_feature.csv
+Overall country trajectory overview,assets/overall_country_trajectory_overview.png
+Flatness ranking chart,assets/flatness_ranking_by_country.png
+Shape mismatch vs bias chart,assets/shape_mismatch_vs_bias.png
+Training calibration curve,assets/training_calibration_curve.png
+Training probability distribution,assets/training_probability_distribution.png
+Within-country country share scatter,assets/within_country_country_share_scatter.png
+Grouped-country CV country share scatter,assets/grouped_country_cv_country_share_scatter.png
+Grouped-country CV fold metrics,assets/grouped_country_cv_fold_metrics.png

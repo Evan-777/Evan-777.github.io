@@ -1,0 +1,34 @@
+metric,model_label,value,split_scheme,notes
+training_auc,ggACene jan24,0.910946005117367,within-country stratified split,Legacy benchmark from ggACene
+testing_auc,ggACene jan24,0.86662984673667,within-country stratified split,Legacy benchmark from ggACene
+cv_best_kappa,ggACene jan24,0.73268811511907,within-country stratified split,Legacy benchmark from ggACene
+train_rows,ggACene jan24,323964,within-country stratified split,Legacy benchmark from ggACene
+train_cols,ggACene jan24,11,within-country stratified split,Legacy benchmark from ggACene
+test_rows,ggACene jan24,,within-country stratified split,Legacy benchmark from ggACene
+old_yes_share,ggACene jan24,0.230692299144349,within-country stratified split,Legacy benchmark from ggACene
+new_yes_share,ggACene jan24,,within-country stratified split,Legacy benchmark from ggACene
+training_auc,ggACene v2_new_data,0.980536281191341,within-country stratified split,Updated ggACene benchmark
+testing_auc,ggACene v2_new_data,0.862739161918409,within-country stratified split,Updated ggACene benchmark
+cv_best_kappa,ggACene v2_new_data,0.722648394329498,within-country stratified split,Updated ggACene benchmark
+train_rows,ggACene v2_new_data,323534,within-country stratified split,Updated ggACene benchmark
+train_cols,ggACene v2_new_data,11,within-country stratified split,Updated ggACene benchmark
+test_rows,ggACene v2_new_data,138665,within-country stratified split,Updated ggACene benchmark
+old_yes_share,ggACene v2_new_data,0.231802530800472,within-country stratified split,Updated ggACene benchmark
+new_yes_share,ggACene v2_new_data,0.231802530800472,within-country stratified split,Updated ggACene benchmark
+within_country_train_auc,gtma_global_gridded_ac V2,0.99962297759998,within-country stratified split,Current V2 bundle metrics
+within_country_test_auc,gtma_global_gridded_ac V2,0.948963866254753,within-country stratified split,Current V2 bundle metrics
+within_country_train_accuracy,gtma_global_gridded_ac V2,0.985825020845558,within-country stratified split,Current V2 bundle metrics
+within_country_test_accuracy,gtma_global_gridded_ac V2,0.89830265702213,within-country stratified split,Current V2 bundle metrics
+within_country_train_kappa,gtma_global_gridded_ac V2,0.96106472127878,within-country stratified split,Current V2 bundle metrics
+within_country_test_kappa,gtma_global_gridded_ac V2,0.71446701732055,within-country stratified split,Current V2 bundle metrics
+within_country_train_sensitivity,gtma_global_gridded_ac V2,0.999866968205401,within-country stratified split,Current V2 bundle metrics
+within_country_test_sensitivity,gtma_global_gridded_ac V2,0.779457125231339,within-country stratified split,Current V2 bundle metrics
+within_country_train_specificity,gtma_global_gridded_ac V2,0.981579794079794,within-country stratified split,Current V2 bundle metrics
+within_country_test_specificity,gtma_global_gridded_ac V2,0.934241208842459,within-country stratified split,Current V2 bundle metrics
+within_country_train_threshold,gtma_global_gridded_ac V2,0.55,within-country stratified split,Current V2 bundle metrics
+within_country_test_threshold,gtma_global_gridded_ac V2,0.55,within-country stratified split,Current V2 bundle metrics
+grouped_country_cv_mean_auc,gtma_global_gridded_ac V2,0.726946825005941,grouped-by-country 5-fold CV,Fixed best tune; no retuning
+grouped_country_cv_mean_accuracy,gtma_global_gridded_ac V2,0.719969991870029,grouped-by-country 5-fold CV,Fixed best tune; no retuning
+grouped_country_cv_mean_kappa,gtma_global_gridded_ac V2,0.11529206707676,grouped-by-country 5-fold CV,Fixed best tune; no retuning
+grouped_country_cv_mean_sensitivity,gtma_global_gridded_ac V2,0.169421679597531,grouped-by-country 5-fold CV,Fixed best tune; no retuning
+grouped_country_cv_mean_specificity,gtma_global_gridded_ac V2,0.935945860186448,grouped-by-country 5-fold CV,Fixed best tune; no retuning

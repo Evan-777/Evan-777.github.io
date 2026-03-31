@@ -1,0 +1,86 @@
+[
+  {
+    "objectID": "training-audit.html#ggacene-comparison",
+    "href": "training-audit.html#ggacene-comparison",
+    "title": "Training Audit",
+    "section": "ggACene Comparison",
+    "text": "ggACene Comparison"
+  },
+  {
+    "objectID": "training-audit.html#country-level-share-diagnostics",
+    "href": "training-audit.html#country-level-share-diagnostics",
+    "title": "Training Audit",
+    "section": "Country-Level Share Diagnostics",
+    "text": "Country-Level Share Diagnostics"
+  },
+  {
+    "objectID": "training-audit.html#static-audit-figures",
+    "href": "training-audit.html#static-audit-figures",
+    "title": "Training Audit",
+    "section": "Static Audit Figures",
+    "text": "Static Audit Figures"
+  },
+  {
+    "objectID": "index.html#flatness-ranking",
+    "href": "index.html#flatness-ranking",
+    "title": "Executive Summary",
+    "section": "Flatness Ranking",
+    "text": "Flatness Ranking"
+  },
+  {
+    "objectID": "index.html#static-figures",
+    "href": "index.html#static-figures",
+    "title": "Executive Summary",
+    "section": "Static Figures",
+    "text": "Static Figures"
+  },
+  {
+    "objectID": "index.html#focus-countries",
+    "href": "index.html#focus-countries",
+    "title": "Executive Summary",
+    "section": "Focus Countries",
+    "text": "Focus Countries"
+  },
+  {
+    "objectID": "index.html#downloads",
+    "href": "index.html#downloads",
+    "title": "Executive Summary",
+    "section": "Downloads",
+    "text": "Downloads"
+  },
+  {
+    "objectID": "focus-countries.html",
+    "href": "focus-countries.html",
+    "title": "Focus Countries",
+    "section": "",
+    "text": "Reasons: top_matched_rows\n\n\n\n\n\n\n\n\n\n\nReasons: top_country_mae; top_matched_rows\n\n\n\n\n\n\n\n\n\n\nReasons: top_country_mae\n\n\n\n\n\n\n\n\n\n\nReasons: forced_focus; top_country_mae; top_matched_rows\n\n\n\n\n\n\n\n\n\n\nReasons: forced_focus; top_country_mae; top_matched_rows\n\n\n\n\n\n\n\n\n\n\nReasons: forced_focus"
+  },
+  {
+    "objectID": "focus-countries.html#countries",
+    "href": "focus-countries.html#countries",
+    "title": "Focus Countries",
+    "section": "",
+    "text": "Reasons: top_matched_rows\n\n\n\n\n\n\n\n\n\n\nReasons: top_country_mae; top_matched_rows\n\n\n\n\n\n\n\n\n\n\nReasons: top_country_mae\n\n\n\n\n\n\n\n\n\n\nReasons: forced_focus; top_country_mae; top_matched_rows\n\n\n\n\n\n\n\n\n\n\nReasons: forced_focus; top_country_mae; top_matched_rows\n\n\n\n\n\n\n\n\n\n\nReasons: forced_focus"
+  },
+  {
+    "objectID": "observed-comparison.html#static-figure-summary",
+    "href": "observed-comparison.html#static-figure-summary",
+    "title": "Observed Comparison",
+    "section": "Static Figure Summary",
+    "text": "Static Figure Summary"
+  },
+  {
+    "objectID": "observed-comparison.html#shape-mismatch-tables",
+    "href": "observed-comparison.html#shape-mismatch-tables",
+    "title": "Observed Comparison",
+    "section": "Shape Mismatch Tables",
+    "text": "Shape Mismatch Tables"
+  },
+  {
+    "objectID": "observed-comparison.html#covariate-movement-vs-prediction-movement",
+    "href": "observed-comparison.html#covariate-movement-vs-prediction-movement",
+    "title": "Observed Comparison",
+    "section": "Covariate Movement vs Prediction Movement",
+    "text": "Covariate Movement vs Prediction Movement"
+  }
+]
